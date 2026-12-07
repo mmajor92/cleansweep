@@ -1,0 +1,199 @@
+{
+  "seed": 427639,
+  "slack": 1,
+  "bridges": [
+    "tutmask",
+    "human"
+  ],
+  "legs": [
+    {
+      "cat": "date",
+      "anchor": {
+        "ent": "actium",
+        "family": "actium",
+        "name": "The Battle of Actium",
+        "hint": "the sea battle that made Octavian master of Rome",
+        "clue": "a Roman naval battle",
+        "cat": "date",
+        "phrase": "the Battle of Actium",
+        "label": "Battle of Actium",
+        "value": -31,
+        "approx": false,
+        "status": "verified",
+        "source": "https://westernciv.com/chronology/rome/",
+        "note": "Octavian beat Mark Antony and Cleopatra.",
+        "warmup": false,
+        "fame": 2
+      },
+      "items": [
+        {
+          "ent": "tutmask",
+          "family": "tutmask",
+          "name": "Tutankhamun's gold mask",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the making of Tutankhamun's gold mask",
+          "label": "Tutankhamun's mask made",
+          "value": -1323,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.britannica.com/topic/Tutankhamun",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "length",
+      "anchor": {
+        "ent": "tutmask",
+        "family": "tutmask",
+        "name": "Tutankhamun's gold mask",
+        "hint": "",
+        "clue": "",
+        "cat": "length",
+        "phrase": "the height of Tutankhamun's gold mask",
+        "label": "Tutankhamun's mask height",
+        "value": 0.54,
+        "approx": true,
+        "status": "verified",
+        "source": "https://www.britannica.com/topic/Tutankhamun",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "tennis",
+          "family": "tennis",
+          "name": "A tennis net",
+          "hint": "the net across the middle of a tennis court",
+          "clue": "part of a racket-sport court",
+          "cat": "length",
+          "phrase": "the height of a tennis net at the centre",
+          "label": "Tennis net height",
+          "value": 0.914,
+          "approx": false,
+          "status": "verified",
+          "source": "https://itftennis.com/media/7221/2025-rules-of-tennis-english.pdf",
+          "note": "That is exactly 3 feet. It is higher at the posts.",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "camel",
+          "family": "camel",
+          "name": "A dromedary camel",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the height of a dromedary camel",
+          "label": "Camel height",
+          "value": 2.1,
+          "approx": true,
+          "status": "verified",
+          "source": "https://en.wikipedia.org/wiki/Camel",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "human",
+          "family": "human",
+          "name": "An average adult human",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the height of an average adult human",
+          "label": "Average adult height",
+          "value": 1.65,
+          "approx": true,
+          "status": "unchecked",
+          "source": "typical figure",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "weight",
+      "anchor": {
+        "ent": "human",
+        "family": "human",
+        "name": "An average adult human",
+        "hint": "",
+        "clue": "",
+        "cat": "weight",
+        "phrase": "the average weight of an adult human, worldwide",
+        "label": "Average adult weight",
+        "value": 62,
+        "approx": true,
+        "status": "verified",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3408332/",
+        "note": "A 2012 study put the world's adults at 62 kg on average.",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "seaotter",
+          "family": "seaotter",
+          "name": "An adult male northern sea otter",
+          "hint": "",
+          "clue": "",
+          "cat": "weight",
+          "phrase": "the weight of an adult male northern sea otter",
+          "label": "A northern sea otter",
+          "value": 40,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.adfg.alaska.gov/index.cfm?adfg=viewing.marinemammals&species=seaotter",
+          "note": "Southern sea otters are smaller: males average about 29 kg.",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "greyhound",
+          "family": "greyhound",
+          "name": "A greyhound",
+          "hint": "the fastest dog breed",
+          "clue": "a racing dog",
+          "cat": "weight",
+          "phrase": "the weight of an adult greyhound",
+          "label": "Greyhound weight",
+          "value": 30,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.hillsvet.com.mx/content/dam/cp-sites/hills/hills-vet/es_mx/general/pdf/breeding_ideal_weight_ranges_canine_feline-secured.pdf",
+          "note": "Greyhounds weigh 27 to 32 kilograms.",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "cheetah",
+          "family": "cheetah",
+          "name": "A cheetah",
+          "hint": "",
+          "clue": "",
+          "cat": "weight",
+          "phrase": "the average weight of an adult cheetah",
+          "label": "Cheetah weight (average)",
+          "value": 45,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.torontozoo.com/animals/Cheetah",
+          "note": "Adults weigh roughly 35 to 65 kilograms.",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    }
+  ],
+  "warmUp": false,
+  "deepCut": false,
+  "deepCutAt": -1,
+  "num": 54
+}

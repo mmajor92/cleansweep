@@ -1,0 +1,245 @@
+{
+  "seed": 530586,
+  "slack": 1,
+  "bridges": [
+    "spitfire",
+    "bugatti",
+    "shanghai",
+    "cuttysark"
+  ],
+  "legs": [
+    {
+      "cat": "date",
+      "anchor": {
+        "ent": "stadedefrance",
+        "family": "stadedefrance",
+        "name": "The Stade de France",
+        "hint": "France's national stadium, just north of Paris",
+        "clue": "a national stadium north of Paris",
+        "cat": "date",
+        "phrase": "the opening of the Stade de France",
+        "label": "Stade de France opens",
+        "value": 1998,
+        "approx": false,
+        "status": "verified",
+        "source": "https://en.wikipedia.org/wiki/Stade_de_France",
+        "note": "It opened on 28 January 1998 with a friendly: France 1, Spain 0.",
+        "warmup": false,
+        "fame": 2
+      },
+      "items": [
+        {
+          "ent": "gameboy",
+          "family": "gameboy",
+          "name": "The original Game Boy",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the release of the original Game Boy",
+          "label": "Game Boy released",
+          "value": 1989,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.nintendo.co.jp/hardware/gamelines/gameboy.html",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "spitfire",
+          "family": "spitfire",
+          "name": "The Spitfire",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the first flight of the Spitfire",
+          "label": "Spitfire first flies",
+          "value": 1936,
+          "approx": false,
+          "status": "wikidata",
+          "source": "https://www.wikidata.org/wiki/Q29190",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "speed",
+      "anchor": {
+        "ent": "spitfire",
+        "family": "spitfire",
+        "name": "The Spitfire",
+        "hint": "",
+        "clue": "",
+        "cat": "speed",
+        "phrase": "the top speed of a Spitfire",
+        "label": "Spitfire top speed",
+        "value": 595.5,
+        "approx": true,
+        "status": "verified",
+        "source": "https://simple.wikipedia.org/wiki/Supermarine_Spitfire",
+        "note": "Speeds varied by version.",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "bugatti",
+          "family": "bugatti",
+          "name": "The Bugatti Chiron",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the one-way record speed of a Bugatti Chiron Super Sport 300+",
+          "label": "Bugatti record",
+          "value": 490,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.xataka.com/energia/thrust-ssc-a-393-044-km-h-sonda-parker-vehiculos-rapidos-hechos-hombre-sus-record-velocidad",
+          "note": "That run was one-way in a modified car.",
+          "warmup": false,
+          "fame": 2
+        }
+      ]
+    },
+    {
+      "cat": "date",
+      "anchor": {
+        "ent": "bugatti",
+        "family": "bugatti",
+        "name": "The Bugatti Chiron",
+        "hint": "",
+        "clue": "",
+        "cat": "date",
+        "phrase": "the Bugatti Chiron's 490 km/h record run",
+        "label": "Bugatti record run",
+        "value": 2019,
+        "approx": false,
+        "status": "verified",
+        "source": "https://www.xataka.com/energia/thrust-ssc-a-393-044-km-h-sonda-parker-vehiculos-rapidos-hechos-hombre-sus-record-velocidad",
+        "note": "It happened on 2 August 2019.",
+        "warmup": false,
+        "fame": 2
+      },
+      "items": [
+        {
+          "ent": "juno",
+          "family": "juno",
+          "name": "Juno",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the launch of Juno",
+          "label": "Juno launched",
+          "value": 2011,
+          "approx": false,
+          "status": "unchecked",
+          "source": "well-known date",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "shanghai",
+          "family": "shanghai",
+          "name": "Shanghai Tower",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the opening of Shanghai Tower",
+          "label": "Shanghai Tower opens",
+          "value": 2016,
+          "approx": false,
+          "status": "verified",
+          "source": "https://blog.sothebysrealty.ae/the-journal/fastest-lift-in-the-world",
+          "note": "",
+          "warmup": false,
+          "fame": 2
+        }
+      ]
+    },
+    {
+      "cat": "speed",
+      "anchor": {
+        "ent": "shanghai",
+        "family": "shanghai",
+        "name": "Shanghai Tower",
+        "hint": "",
+        "clue": "",
+        "cat": "speed",
+        "phrase": "the speed of the fastest elevators in Shanghai Tower",
+        "label": "Shanghai Tower elevator",
+        "value": 74,
+        "approx": false,
+        "status": "verified",
+        "source": "https://blog.sothebysrealty.ae/the-journal/fastest-lift-in-the-world",
+        "note": "That is 20.5 metres per second.",
+        "warmup": false,
+        "fame": 2
+      },
+      "items": [
+        {
+          "ent": "cuttysark",
+          "family": "cuttysark",
+          "name": "The Cutty Sark",
+          "hint": "the tea clipper now preserved in Greenwich",
+          "clue": "a sailing ship from the 1800s",
+          "cat": "speed",
+          "phrase": "the top speed of the Cutty Sark",
+          "label": "Cutty Sark top speed",
+          "value": 32.4,
+          "approx": true,
+          "status": "verified",
+          "source": "https://en.wikipedia.org/wiki/Cutty_Sark",
+          "note": "The highest speed logged was 17.5 knots.",
+          "warmup": false,
+          "fame": 2
+        }
+      ]
+    },
+    {
+      "cat": "count",
+      "anchor": {
+        "ent": "cuttysark",
+        "family": "cuttysark",
+        "name": "The Cutty Sark",
+        "hint": "the tea clipper now preserved in Greenwich",
+        "clue": "a sailing ship from the 1800s",
+        "cat": "count",
+        "phrase": "the number of masts on the Cutty Sark",
+        "label": "Cutty Sark masts",
+        "value": 3,
+        "approx": false,
+        "status": "verified",
+        "source": "https://www.rmg.co.uk/cutty-sark/history",
+        "note": "",
+        "warmup": false,
+        "fame": 2
+      },
+      "items": [
+        {
+          "ent": "statue",
+          "family": "statue",
+          "name": "The Statue of Liberty",
+          "hint": "",
+          "clue": "",
+          "cat": "count",
+          "phrase": "the number of rays on the Statue of Liberty's crown",
+          "label": "Statue of Liberty rays",
+          "value": 7,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm",
+          "note": "They stand for the seven seas and continents.",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    }
+  ],
+  "warmUp": false,
+  "deepCut": false,
+  "deepCutAt": -1,
+  "num": 67
+}

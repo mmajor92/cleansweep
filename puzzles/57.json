@@ -1,0 +1,199 @@
+{
+  "seed": 451396,
+  "slack": 1,
+  "bridges": [
+    "mini",
+    "londoneye"
+  ],
+  "legs": [
+    {
+      "cat": "length",
+      "anchor": {
+        "ent": "dairycow",
+        "family": "dairycow",
+        "name": "A dairy cow",
+        "hint": "",
+        "clue": "",
+        "cat": "length",
+        "phrase": "the height of a dairy cow",
+        "label": "Dairy cow height",
+        "value": 1.45,
+        "approx": true,
+        "status": "verified",
+        "source": "https://www.holsteinusa.com/holstein_breed/breedhistory.html",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "ostrich",
+          "family": "ostrich",
+          "name": "An ostrich",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the height of an ostrich",
+          "label": "Ostrich height",
+          "value": 2.5,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.britannica.com/animal/ostrich",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "saltcroc",
+          "family": "saltcroc",
+          "name": "A saltwater crocodile",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the length of a saltwater crocodile",
+          "label": "Saltwater crocodile length",
+          "value": 4.5,
+          "approx": true,
+          "status": "unchecked",
+          "source": "typical figure",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "footballgoal",
+          "family": "football",
+          "name": "A football goal",
+          "hint": "the goal between the posts",
+          "clue": "part of a team-sport pitch",
+          "cat": "length",
+          "phrase": "the width of a football goal",
+          "label": "Football goal width",
+          "value": 7.32,
+          "approx": false,
+          "status": "verified",
+          "source": "https://en.wikipedia.org/wiki/Football_pitch",
+          "note": "That is 8 yards, unchanged since 1863.",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "mini",
+          "family": "mini",
+          "name": "The original Mini",
+          "hint": "the classic small car designed by Alec Issigonis",
+          "clue": "a small British car",
+          "cat": "length",
+          "phrase": "the length of an original Mini car",
+          "label": "Mini length",
+          "value": 3.05,
+          "approx": false,
+          "status": "verified",
+          "source": "https://dlab.epfl.ch/wikispeedia/wpcd/wp/m/Mini.htm",
+          "note": "The brief was a box 10 feet long.",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "date",
+      "anchor": {
+        "ent": "mini",
+        "family": "mini",
+        "name": "The original Mini",
+        "hint": "the classic small car designed by Alec Issigonis",
+        "clue": "a small British car",
+        "cat": "date",
+        "phrase": "the launch of the original Mini",
+        "label": "Mini launched",
+        "value": 1959,
+        "approx": false,
+        "status": "verified",
+        "source": "https://dlab.epfl.ch/wikispeedia/wpcd/wp/m/Mini.htm",
+        "note": "It was announced on 26 August 1959.",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "londoneye",
+          "family": "londoneye",
+          "name": "The London Eye",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the opening of the London Eye to the public",
+          "label": "London Eye opens",
+          "value": 2000,
+          "approx": false,
+          "status": "verified",
+          "source": "https://en.wikipedia.com/wiki/London_Eye",
+          "note": "Paying passengers rode from 9 March 2000.",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "weight",
+      "anchor": {
+        "ent": "londoneye",
+        "family": "londoneye",
+        "name": "The London Eye",
+        "hint": "",
+        "clue": "",
+        "cat": "weight",
+        "phrase": "the weight of the London Eye wheel and capsules",
+        "label": "London Eye, total",
+        "value": 2100000,
+        "approx": false,
+        "status": "verified",
+        "source": "https://dev.bookbrowse.com/mag/btb/index.cfm/book_number/2090/the-london-eye-mystery",
+        "note": "Each of the 32 capsules weighs 10 tonnes.",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "crawler",
+          "family": "crawler",
+          "name": "NASA's crawler-transporter",
+          "hint": "the giant tracked machine that carries rockets to the launch pad",
+          "clue": "a giant tracked vehicle at Kennedy Space Center",
+          "cat": "weight",
+          "phrase": "the weight of NASA's crawler-transporter",
+          "label": "Crawler-transporter weight",
+          "value": 2721000,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.guinnessworldrecords.com/world-records/62680-largest-land-transport-vehicle",
+          "note": "NASA gives about 2,860 tonnes for the original and about 3,000 tonnes for the upgraded one.",
+          "warmup": false,
+          "fame": 2
+        },
+        {
+          "ent": "shuttle",
+          "family": "shuttle",
+          "name": "The Space Shuttle",
+          "hint": "",
+          "clue": "",
+          "cat": "weight",
+          "phrase": "the weight of the Space Shuttle at liftoff",
+          "label": "Space Shuttle at liftoff",
+          "value": 2030000,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.slideshare.net/sanketzade/satellite-launching-vehicles-72055476",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    }
+  ],
+  "warmUp": false,
+  "deepCut": false,
+  "deepCutAt": -1,
+  "num": 57
+}

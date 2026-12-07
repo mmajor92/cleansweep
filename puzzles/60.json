@@ -1,0 +1,199 @@
+{
+  "seed": 475153,
+  "slack": 1,
+  "bridges": [
+    "dartboard",
+    "horse"
+  ],
+  "legs": [
+    {
+      "cat": "count",
+      "anchor": {
+        "ent": "dice",
+        "family": "dice",
+        "name": "A pair of dice",
+        "hint": "",
+        "clue": "",
+        "cat": "count",
+        "phrase": "the number of dots on a pair of dice",
+        "label": "Dots on two dice",
+        "value": 42,
+        "approx": false,
+        "status": "definitional",
+        "source": "definition",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "dartboard",
+          "family": "dartboard",
+          "name": "A dartboard",
+          "hint": "",
+          "clue": "",
+          "cat": "count",
+          "phrase": "the number of numbered segments on a dartboard",
+          "label": "Dartboard segments",
+          "value": 20,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.pdc.tv/rules-darts",
+          "note": "They are numbered 1 to 20.",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "length",
+      "anchor": {
+        "ent": "dartboard",
+        "family": "dartboard",
+        "name": "A dartboard",
+        "hint": "",
+        "clue": "",
+        "cat": "length",
+        "phrase": "the diameter of a dartboard",
+        "label": "Dartboard diameter",
+        "value": 0.451,
+        "approx": false,
+        "status": "verified",
+        "source": "https://www.dimensions.com/element/dartboard",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "starrynight",
+          "family": "starrynight",
+          "name": "The Starry Night",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the height of The Starry Night",
+          "label": "Starry Night height",
+          "value": 0.737,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.moma.org/collection/works/79802",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "horse",
+          "family": "horse",
+          "name": "A horse",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the height of a horse at the shoulder",
+          "label": "Horse height at the shoulder",
+          "value": 1.6,
+          "approx": true,
+          "status": "unchecked",
+          "source": "typical figure",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "speed",
+      "anchor": {
+        "ent": "horse",
+        "family": "horse",
+        "name": "A horse",
+        "hint": "",
+        "clue": "",
+        "cat": "speed",
+        "phrase": "the top galloping speed of a horse",
+        "label": "Horse top speed",
+        "value": 70,
+        "approx": true,
+        "status": "verified",
+        "source": "https://www.vercalendario.info/en/what/guinness-records-for-fastest_speed_for_a_race_horse.html",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "hindenburg",
+          "family": "hindenburg",
+          "name": "The Hindenburg",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the top speed of the airship Hindenburg",
+          "label": "Hindenburg top speed",
+          "value": 135,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.wikidata.org/wiki/Q217964",
+          "note": "Sources give 122 to 135 km/h.",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "tennis",
+          "family": "tennis",
+          "name": "The fastest tennis serve",
+          "hint": "Sam Groth at a Challenger event in South Korea",
+          "clue": "a big server",
+          "cat": "speed",
+          "phrase": "the fastest recorded tennis serve",
+          "label": "Fastest tennis serve",
+          "value": 263.4,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.onlinegambling.com/fastest-tennis-serve",
+          "note": "Sam Groth served it in 2012. It is widely quoted but is not an official record.",
+          "warmup": false,
+          "fame": 1
+        },
+        {
+          "ent": "cessna172",
+          "family": "cessna172",
+          "name": "A Cessna 172",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the cruising speed of a Cessna 172",
+          "label": "Cessna 172 cruising speed",
+          "value": 226,
+          "approx": true,
+          "status": "verified",
+          "source": "https://cessna.txtav.com/en/piston/cessna-skyhawk",
+          "note": "",
+          "warmup": false,
+          "fame": 2
+        },
+        {
+          "ent": "f1car",
+          "family": "f1car",
+          "name": "A Formula 1 car",
+          "hint": "the fastest speed ever recorded in an F1 race",
+          "clue": "a racing car",
+          "cat": "speed",
+          "phrase": "the highest speed recorded by a Formula 1 car in a Grand Prix",
+          "label": "F1 record speed",
+          "value": 372.5,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.williamsf1.com/posts/253b1dc5-aee9-4d3b-b720-8e30f3a83093/how-fast-can-an-f1-car-go",
+          "note": "Valtteri Bottas hit it in a Williams at the 2016 Mexican Grand Prix.",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    }
+  ],
+  "warmUp": false,
+  "deepCut": true,
+  "deepCutAt": 4,
+  "num": 60
+}
