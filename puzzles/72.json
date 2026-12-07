@@ -1,0 +1,215 @@
+{
+  "seed": 570181,
+  "slack": 1,
+  "bridges": [
+    "hubble",
+    "saturn"
+  ],
+  "legs": [
+    {
+      "cat": "date",
+      "anchor": {
+        "ent": "tube",
+        "family": "tube",
+        "name": "The London Underground",
+        "hint": "the Tube, the world's oldest underground railway",
+        "clue": "a capital city's underground railway",
+        "cat": "date",
+        "phrase": "the opening of the first London Underground line",
+        "label": "Tube opens",
+        "value": 1863,
+        "approx": false,
+        "status": "verified",
+        "source": "https://en.wikipedia.org/wiki/London_Underground",
+        "note": "It ran between Paddington and Farringdon on 10 January 1863.",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "gagarin",
+          "family": "gagarin",
+          "name": "The first human spaceflight",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the first human spaceflight, by Yuri Gagarin",
+          "label": "First human in space",
+          "value": 1961,
+          "approx": false,
+          "status": "verified",
+          "source": "https://glynde.info/history/document.php?id=52",
+          "note": "Yuri Gagarin became the first person in space.",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "shard",
+          "family": "shard",
+          "name": "The Shard",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the inauguration of the Shard",
+          "label": "Shard inaugurated",
+          "value": 2012,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.the-shard.com/news-events/news-events/2017/the-shard-five-years-on/",
+          "note": "Its viewing gallery opened in February 2013.",
+          "warmup": false,
+          "fame": 3,
+          "closer": {
+            "rival": {
+              "ent": "starrynight",
+              "family": "starrynight",
+              "name": "The Starry Night",
+              "label": "Starry Night painted",
+              "phrase": "the painting of The Starry Night",
+              "value": 1889,
+              "fame": 3,
+              "status": "verified",
+              "source": "https://www.moma.org/collection/works/79802"
+            },
+            "itemOn": "up",
+            "dItem": 51,
+            "dRival": 72
+          }
+        },
+        {
+          "ent": "hubble",
+          "family": "hubble",
+          "name": "The Hubble Space Telescope",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the launch of the Hubble Space Telescope",
+          "label": "Hubble launched",
+          "value": 1990,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.nasa.gov/content/goddard/nasa-refresher-on-hubble-facts-for-the-25th-anniversary",
+          "note": "Space Shuttle Discovery carried it up on 24 April 1990.",
+          "warmup": false,
+          "fame": 2
+        }
+      ]
+    },
+    {
+      "cat": "speed",
+      "anchor": {
+        "ent": "hubble",
+        "family": "hubble",
+        "name": "The Hubble Space Telescope",
+        "hint": "",
+        "clue": "",
+        "cat": "speed",
+        "phrase": "the orbital speed of the Hubble Space Telescope",
+        "label": "Hubble orbital speed",
+        "value": 27300,
+        "approx": true,
+        "status": "verified",
+        "source": "https://www.nasa.gov/content/goddard/nasa-refresher-on-hubble-facts-for-the-25th-anniversary",
+        "note": "",
+        "warmup": false,
+        "fame": 2
+      },
+      "items": [
+        {
+          "ent": "pluto",
+          "family": "pluto",
+          "name": "Pluto",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the orbital speed of Pluto",
+          "label": "Pluto orbital speed",
+          "value": 17000,
+          "approx": true,
+          "status": "verified",
+          "source": "https://solarsystem.nasa.gov/pluto-by-the-numbers/?intent=121",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "x15",
+          "family": "x15",
+          "name": "The North American X-15",
+          "hint": "a rocket plane that flew to the edge of space",
+          "clue": "an American rocket plane from the 1960s",
+          "cat": "speed",
+          "phrase": "the top speed of the North American X-15 (set by the X-15A-2 in 1967)",
+          "label": "X-15 top speed",
+          "value": 7274,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.thisdayinaviation.com/tag/william-j-knight/",
+          "note": "Pete Knight set the record on 3 October 1967. It still stands.",
+          "warmup": false,
+          "fame": 1
+        },
+        {
+          "ent": "saturn",
+          "family": "saturn",
+          "name": "The Saturn V",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the speed of the Saturn V when its first stage burned out",
+          "label": "Saturn V speed at burnout",
+          "value": 9900,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.nasa.gov/history/sp-4206/ch3.htm",
+          "note": "That was at a height of about 67 km.",
+          "warmup": false,
+          "fame": 2
+        }
+      ]
+    },
+    {
+      "cat": "count",
+      "anchor": {
+        "ent": "saturn",
+        "family": "saturn",
+        "name": "The Saturn V",
+        "hint": "",
+        "clue": "",
+        "cat": "count",
+        "phrase": "the number of F-1 engines on the first stage of the Saturn V",
+        "label": "Saturn V engines",
+        "value": 5,
+        "approx": false,
+        "status": "verified",
+        "source": "https://www.nasa.gov/history/sp-4206/ch3.htm",
+        "note": "",
+        "warmup": false,
+        "fame": 2
+      },
+      "items": [
+        {
+          "ent": "blackcab",
+          "family": "blackcab",
+          "name": "A London black cab",
+          "hint": "",
+          "clue": "",
+          "cat": "count",
+          "phrase": "the number of passenger seats in an electric London black cab",
+          "label": "Black cab seats",
+          "value": 6,
+          "approx": false,
+          "status": "verified",
+          "source": "https://levc.com/tx/",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    }
+  ],
+  "warmUp": false,
+  "deepCut": true,
+  "deepCutAt": 4,
+  "num": 72
+}

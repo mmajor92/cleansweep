@@ -1,0 +1,238 @@
+{
+  "seed": 546424,
+  "slack": 1,
+  "bridges": [
+    "ingenuity",
+    "monopoly",
+    "iphone1"
+  ],
+  "legs": [
+    {
+      "cat": "speed",
+      "anchor": {
+        "ent": "komodo",
+        "family": "komodo",
+        "name": "A Komodo dragon",
+        "hint": "",
+        "clue": "",
+        "cat": "speed",
+        "phrase": "the top speed of a Komodo dragon",
+        "label": "Komodo dragon top speed",
+        "value": 20,
+        "approx": true,
+        "status": "verified",
+        "source": "https://globalconservation.org/endangered-species/komodo-dragon",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "ingenuity",
+          "family": "ingenuity",
+          "name": "The Ingenuity helicopter",
+          "hint": "the first helicopter to fly on Mars",
+          "clue": "a small robotic aircraft",
+          "cat": "speed",
+          "phrase": "the top speed of the Ingenuity helicopter",
+          "label": "Ingenuity top speed",
+          "value": 36,
+          "approx": false,
+          "status": "verified",
+          "source": "https://en.wikipedia.org/wiki/Ingenuity_(helicopter)",
+          "note": "That is 10 metres per second.",
+          "warmup": false,
+          "fame": 2
+        }
+      ]
+    },
+    {
+      "cat": "count",
+      "anchor": {
+        "ent": "ingenuity",
+        "family": "ingenuity",
+        "name": "The Ingenuity helicopter",
+        "hint": "the first helicopter to fly on Mars",
+        "clue": "a small robotic aircraft",
+        "cat": "count",
+        "phrase": "the number of flights the Ingenuity helicopter made",
+        "label": "Ingenuity flights",
+        "value": 72,
+        "approx": false,
+        "status": "verified",
+        "source": "https://en.wikipedia.org/wiki/Ingenuity_(helicopter)",
+        "note": "It was only planned to make five.",
+        "warmup": false,
+        "fame": 2
+      },
+      "items": [
+        {
+          "ent": "monopoly",
+          "family": "monopoly",
+          "name": "A Monopoly board",
+          "hint": "the board game with Mayfair and Old Kent Road",
+          "clue": "a famous board game",
+          "cat": "count",
+          "phrase": "the number of spaces on a Monopoly board",
+          "label": "Monopoly board spaces",
+          "value": 40,
+          "approx": false,
+          "status": "verified",
+          "source": "https://toytales.ca/monopoly-turns-80",
+          "note": "A standard game has 28 properties.",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "date",
+      "anchor": {
+        "ent": "monopoly",
+        "family": "monopoly",
+        "name": "A Monopoly board",
+        "hint": "the board game with Mayfair and Old Kent Road",
+        "clue": "a famous board game",
+        "cat": "date",
+        "phrase": "Parker Brothers buying the rights to Monopoly",
+        "label": "Monopoly bought",
+        "value": 1935,
+        "approx": false,
+        "status": "verified",
+        "source": "https://toytales.ca/monopoly-turns-80",
+        "note": "They bought the rights on 19 March 1935.",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "wall",
+          "family": "wall",
+          "name": "The Berlin Wall",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the fall of the Berlin Wall",
+          "label": "Berlin Wall falls",
+          "value": 1989,
+          "approx": false,
+          "status": "verified",
+          "source": "https://britannica.com/quiz/what-very-big-thing-happened-on-this-day",
+          "note": "It fell on 9 November 1989.",
+          "warmup": false,
+          "fame": 3,
+          "closer": {
+            "rival": {
+              "ent": "bigben",
+              "family": "bigben",
+              "name": "Big Ben's tower",
+              "label": "Elizabeth Tower completed",
+              "phrase": "the completion of the Elizabeth Tower",
+              "value": 1859,
+              "fame": 3,
+              "status": "verified",
+              "source": "https://en.wikipedia.org/wiki/Big_Ben"
+            },
+            "itemOn": "up",
+            "dItem": 54,
+            "dRival": 76
+          }
+        },
+        {
+          "ent": "iphone1",
+          "family": "iphone1",
+          "name": "The original iPhone",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the launch of the original iPhone",
+          "label": "iPhone launched",
+          "value": 2007,
+          "approx": false,
+          "status": "verified",
+          "source": "https://everymac.com/systems/apple/iphone/specs/apple-iphone-specs.html",
+          "note": "It was announced in January 2007 and went on sale in June.",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "weight",
+      "anchor": {
+        "ent": "iphone1",
+        "family": "iphone1",
+        "name": "The original iPhone",
+        "hint": "",
+        "clue": "",
+        "cat": "weight",
+        "phrase": "the weight of the original iPhone",
+        "label": "iPhone weight",
+        "value": 0.135,
+        "approx": false,
+        "status": "verified",
+        "source": "https://support.apple.com/kb/SP2",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "heart",
+          "family": "heart",
+          "name": "A human heart",
+          "hint": "",
+          "clue": "",
+          "cat": "weight",
+          "phrase": "the weight of an adult human heart",
+          "label": "A human heart",
+          "value": 0.3,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.sciencefocus.com/the-human-body/top-10-what-are-the-heaviest-organs-in-the-human-body/",
+          "note": "It is about the size of your fist.",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "falcon",
+          "family": "falcon",
+          "name": "A peregrine falcon",
+          "hint": "",
+          "clue": "",
+          "cat": "weight",
+          "phrase": "the average weight of an adult peregrine falcon",
+          "label": "Peregrine falcon weight",
+          "value": 0.7,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.hawkridge.org/raptor/peregrine-falcon/",
+          "note": "Males average about 580 grams and females about 820 grams.",
+          "warmup": false,
+          "fame": 2
+        },
+        {
+          "ent": "violin",
+          "family": "violin",
+          "name": "A violin",
+          "hint": "",
+          "clue": "",
+          "cat": "weight",
+          "phrase": "the weight of a violin",
+          "label": "Violin weight",
+          "value": 0.45,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.britannica.com/art/violin",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    }
+  ],
+  "warmUp": false,
+  "deepCut": false,
+  "deepCutAt": -1,
+  "num": 69
+}

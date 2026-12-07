@@ -1,0 +1,199 @@
+{
+  "seed": 562262,
+  "slack": 1,
+  "bridges": [
+    "dolphin",
+    "cessna172"
+  ],
+  "legs": [
+    {
+      "cat": "speed",
+      "anchor": {
+        "ent": "brownbear",
+        "family": "brownbear",
+        "name": "A brown bear",
+        "hint": "",
+        "clue": "",
+        "cat": "speed",
+        "phrase": "the top speed of a brown bear",
+        "label": "Brown bear top speed",
+        "value": 56,
+        "approx": true,
+        "status": "verified",
+        "source": "https://kids.britannica.com/students/article/brown-bear/643630",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "titanic",
+          "family": "titanic",
+          "name": "The Titanic",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the top speed of the Titanic",
+          "label": "Titanic top speed",
+          "value": 44,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.titanicofficers.com/titanic.html",
+          "note": "That is 24 knots. Its cruising speed was about 39 km/h.",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "moose",
+          "family": "moose",
+          "name": "A moose",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the top speed of a moose",
+          "label": "Moose top speed",
+          "value": 56,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.britannica.com/summary/moose-mammal",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "dolphin",
+          "family": "dolphin",
+          "name": "A bottlenose dolphin",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the top speed of a bottlenose dolphin",
+          "label": "Dolphin top speed",
+          "value": 35,
+          "approx": true,
+          "status": "verified",
+          "source": "https://seaworld.org/animals/all-about/bottlenose-dolphin/characteristics/",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "weight",
+      "anchor": {
+        "ent": "dolphin",
+        "family": "dolphin",
+        "name": "A bottlenose dolphin",
+        "hint": "",
+        "clue": "",
+        "cat": "weight",
+        "phrase": "the weight of a bottlenose dolphin",
+        "label": "Dolphin weight",
+        "value": 250,
+        "approx": true,
+        "status": "verified",
+        "source": "https://seaworld.org/animals/all-about/bottlenose-dolphin/characteristics/",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "parker",
+          "family": "parker",
+          "name": "The Parker Solar Probe",
+          "hint": "the spacecraft that flies closer to the Sun than any other",
+          "clue": "a NASA probe sent to study the Sun",
+          "cat": "weight",
+          "phrase": "the launch mass of the Parker Solar Probe",
+          "label": "Parker Solar Probe",
+          "value": 685,
+          "approx": false,
+          "status": "verified",
+          "source": "https://en.wikipedia.org/wiki/Parker_Solar_Probe",
+          "note": "",
+          "warmup": false,
+          "fame": 1
+        },
+        {
+          "ent": "blackrhino",
+          "family": "blackrhino",
+          "name": "A black rhinoceros",
+          "hint": "",
+          "clue": "",
+          "cat": "weight",
+          "phrase": "the weight of an adult black rhinoceros",
+          "label": "A black rhinoceros",
+          "value": 1100,
+          "approx": true,
+          "status": "verified",
+          "source": "https://rhinos.org/blog/how-long-can-a-rhinos-horn-grow/",
+          "note": "Sources give 700 to 1,600 kg.",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "cessna172",
+          "family": "cessna172",
+          "name": "A Cessna 172",
+          "hint": "",
+          "clue": "",
+          "cat": "weight",
+          "phrase": "the weight of a Cessna 172",
+          "label": "Cessna 172 weight",
+          "value": 767,
+          "approx": true,
+          "status": "verified",
+          "source": "https://cessna.txtav.com/en/piston/cessna-skyhawk",
+          "note": "",
+          "warmup": false,
+          "fame": 2
+        }
+      ]
+    },
+    {
+      "cat": "date",
+      "anchor": {
+        "ent": "cessna172",
+        "family": "cessna172",
+        "name": "A Cessna 172",
+        "hint": "",
+        "clue": "",
+        "cat": "date",
+        "phrase": "the first flight of the Cessna 172",
+        "label": "Cessna 172 first flight",
+        "value": 1955,
+        "approx": false,
+        "status": "verified",
+        "source": "https://en.wikipedia.org/wiki/Cessna_172",
+        "note": "",
+        "warmup": false,
+        "fame": 2
+      },
+      "items": [
+        {
+          "ent": "sydney",
+          "family": "sydney",
+          "name": "The Sydney Harbour Bridge",
+          "hint": "Sydney's steel arch bridge, nicknamed the Coathanger",
+          "clue": "a famous Australian steel arch bridge",
+          "cat": "date",
+          "phrase": "the opening of the Sydney Harbour Bridge",
+          "label": "Sydney Harbour Bridge opens",
+          "value": 1932,
+          "approx": false,
+          "status": "verified",
+          "source": "https://en.wikipedia.org/wiki/Sydney_Harbour_Bridge",
+          "note": "It opened on 19 March 1932.",
+          "warmup": false,
+          "fame": 2
+        }
+      ]
+    }
+  ],
+  "warmUp": false,
+  "deepCut": true,
+  "deepCutAt": 3,
+  "num": 71
+}

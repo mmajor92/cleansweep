@@ -1,0 +1,199 @@
+{
+  "seed": 419720,
+  "slack": 1,
+  "bridges": [
+    "empire",
+    "an225"
+  ],
+  "legs": [
+    {
+      "cat": "count",
+      "anchor": {
+        "ent": "londoneye",
+        "family": "londoneye",
+        "name": "The London Eye",
+        "hint": "",
+        "clue": "",
+        "cat": "count",
+        "phrase": "the number of passengers the London Eye can carry per rotation",
+        "label": "London Eye capacity",
+        "value": 800,
+        "approx": false,
+        "status": "verified",
+        "source": "https://dev.bookbrowse.com/mag/btb/index.cfm/book_number/2090/the-london-eye-mystery",
+        "note": "That is 32 capsules of 25 people.",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "empire",
+          "family": "empire",
+          "name": "The Empire State Building",
+          "hint": "",
+          "clue": "",
+          "cat": "count",
+          "phrase": "the number of steps to the 86th floor of the Empire State Building",
+          "label": "Empire State steps",
+          "value": 1576,
+          "approx": false,
+          "status": "verified",
+          "source": "https://edition.cnn.com/us/empire-state-building-fast-facts",
+          "note": "An annual race called the Run-Up climbs them.",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "length",
+      "anchor": {
+        "ent": "empire",
+        "family": "empire",
+        "name": "The Empire State Building",
+        "hint": "",
+        "clue": "",
+        "cat": "length",
+        "phrase": "the height of the Empire State Building (to the roof)",
+        "label": "Empire State Building height",
+        "value": 381,
+        "approx": false,
+        "status": "verified",
+        "source": "https://en.wikipedia.org/wiki/Empire_State_Building",
+        "note": "The antenna takes it to 443.2 m.",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "towerbridge",
+          "family": "towerbridge",
+          "name": "Tower Bridge",
+          "hint": "the bascule bridge people often mistake for London Bridge",
+          "clue": "a bridge over a river in London",
+          "cat": "length",
+          "phrase": "the total length of Tower Bridge",
+          "label": "Tower Bridge length",
+          "value": 244,
+          "approx": false,
+          "status": "verified",
+          "source": "https://indarch.mtu.edu/node/127",
+          "note": "That is 800 feet.",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "footballpitch",
+          "family": "football",
+          "name": "A football pitch",
+          "hint": "the pitch used at most top stadiums",
+          "clue": "the playing surface for a team sport",
+          "cat": "length",
+          "phrase": "the length of a football pitch (the size FIFA recommends)",
+          "label": "Football pitch length",
+          "value": 105,
+          "approx": true,
+          "status": "verified",
+          "source": "https://en.wikipedia.org/wiki/Football_pitch",
+          "note": "Many top stadiums, including Wembley, use 105 by 68 metres.",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "tajmahal",
+          "family": "tajmahal",
+          "name": "The Taj Mahal",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the height of the Taj Mahal",
+          "label": "Taj Mahal height",
+          "value": 73,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.britannica.com/topic/Taj-Mahal",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "an225",
+          "family": "an225",
+          "name": "The Antonov An-225 Mriya",
+          "hint": "the heaviest aircraft ever built",
+          "clue": "a Ukrainian six-engine cargo plane",
+          "cat": "length",
+          "phrase": "the length of the Antonov An-225 Mriya",
+          "label": "An-225 length",
+          "value": 84,
+          "approx": false,
+          "status": "verified",
+          "source": "https://aerospaceweb.org/aircraft/transport-m/an225/",
+          "note": "Its cargo hold was longer than the Wright Flyer's first flight.",
+          "warmup": false,
+          "fame": 2
+        }
+      ]
+    },
+    {
+      "cat": "speed",
+      "anchor": {
+        "ent": "an225",
+        "family": "an225",
+        "name": "The Antonov An-225 Mriya",
+        "hint": "the heaviest aircraft ever built",
+        "clue": "a Ukrainian six-engine cargo plane",
+        "cat": "speed",
+        "phrase": "the maximum speed of the Antonov An-225 Mriya",
+        "label": "An-225 maximum speed",
+        "value": 850,
+        "approx": true,
+        "status": "verified",
+        "source": "https://aerospaceweb.org/aircraft/transport-m/an225/",
+        "note": "Its cruising speed was about 800 km/h.",
+        "warmup": false,
+        "fame": 2
+      },
+      "items": [
+        {
+          "ent": "tgv",
+          "family": "tgv",
+          "name": "The TGV record run",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the speed of the TGV world record run",
+          "label": "TGV record speed",
+          "value": 574.8,
+          "approx": false,
+          "status": "verified",
+          "source": "https://en.wikipedia.org/wiki/List_of_vehicle_speed_records",
+          "note": "A specially tuned French TGV set the record for a normal wheeled train in April 2007.",
+          "warmup": false,
+          "fame": 2
+        },
+        {
+          "ent": "cyclist",
+          "family": "cyclist",
+          "name": "The bicycle speed record",
+          "hint": "a woman cyclist in the slipstream of a dragster",
+          "clue": "a cycling record",
+          "cat": "speed",
+          "phrase": "the world record speed on a bicycle, set riding behind a dragster",
+          "label": "Bicycle speed record",
+          "value": 296,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.guinnessworldrecords.com/world-records/541331-fastest-bicycle-speed-in-slipstream-overall",
+          "note": "Denise Mueller-Korenek set it on the Bonneville Salt Flats on 16 September 2018.",
+          "warmup": false,
+          "fame": 1
+        }
+      ]
+    }
+  ],
+  "warmUp": false,
+  "deepCut": true,
+  "deepCutAt": 6,
+  "num": 53
+}

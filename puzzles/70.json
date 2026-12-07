@@ -1,0 +1,215 @@
+{
+  "seed": 554343,
+  "slack": 1,
+  "bridges": [
+    "burj",
+    "shard"
+  ],
+  "legs": [
+    {
+      "cat": "count",
+      "anchor": {
+        "ent": "routemaster",
+        "family": "routemaster",
+        "name": "A Routemaster double-decker bus",
+        "hint": "the open-platform red bus that served London until 2005",
+        "clue": "London's classic red double-decker bus",
+        "cat": "count",
+        "phrase": "the number of seats on a Routemaster double-decker bus",
+        "label": "Routemaster seats",
+        "value": 64,
+        "approx": false,
+        "status": "verified",
+        "source": "https://en.wikipedia.org/wiki/AEC_Routemaster",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "snooker",
+          "family": "snooker",
+          "name": "A maximum snooker break",
+          "hint": "a maximum break, potting every ball in order",
+          "clue": "a scoring record in a cue sport",
+          "cat": "count",
+          "phrase": "the highest possible break in snooker",
+          "label": "Maximum snooker break",
+          "value": 147,
+          "approx": false,
+          "status": "definitional",
+          "source": "definition",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "un",
+          "family": "un",
+          "name": "The United Nations",
+          "hint": "",
+          "clue": "",
+          "cat": "count",
+          "phrase": "the number of member states of the United Nations",
+          "label": "UN member states",
+          "value": 193,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.iclrs.org/?p=9666",
+          "note": "",
+          "warmup": false,
+          "fame": 2
+        },
+        {
+          "ent": "burj",
+          "family": "burj",
+          "name": "The Burj Khalifa",
+          "hint": "",
+          "clue": "",
+          "cat": "count",
+          "phrase": "the number of floors in the Burj Khalifa",
+          "label": "Burj Khalifa floors",
+          "value": 163,
+          "approx": false,
+          "status": "verified",
+          "source": "https://worldatlas.com/articles/which-buildings-have-the-highest-number-of-floors-in-the-world.html",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "date",
+      "anchor": {
+        "ent": "burj",
+        "family": "burj",
+        "name": "The Burj Khalifa",
+        "hint": "",
+        "clue": "",
+        "cat": "date",
+        "phrase": "the opening of the Burj Khalifa",
+        "label": "Burj Khalifa opens",
+        "value": 2010,
+        "approx": false,
+        "status": "verified",
+        "source": "https://wandernundmehr.at/faq/wie-hoch-ist-der-monument",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "seikan",
+          "family": "seikan",
+          "name": "The Seikan Tunnel",
+          "hint": "a Japanese undersea railway tunnel",
+          "clue": "a Japanese railway tunnel",
+          "cat": "date",
+          "phrase": "the opening of the Seikan Tunnel",
+          "label": "Seikan Tunnel opens",
+          "value": 1988,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.railtarget.eu/technologies-and-infrastructure/longest-train-tunnels-world-underground-marvels-10067.html",
+          "note": "",
+          "warmup": false,
+          "fame": 1
+        },
+        {
+          "ent": "perseverance",
+          "family": "perseverance",
+          "name": "NASA's Perseverance rover",
+          "hint": "the NASA rover that landed on Mars in 2021",
+          "clue": "a rover on Mars",
+          "cat": "date",
+          "phrase": "the landing of NASA's Perseverance rover on Mars",
+          "label": "Perseverance lands",
+          "value": 2021,
+          "approx": false,
+          "status": "verified",
+          "source": "https://en.wikipedia.org/wiki/Perseverance_(rover)",
+          "note": "",
+          "warmup": false,
+          "fame": 2,
+          "closer": {
+            "rival": {
+              "ent": "bismarck",
+              "family": "bismarck",
+              "name": "The battleship Bismarck",
+              "label": "Bismarck commissioned",
+              "phrase": "the commissioning of the battleship Bismarck",
+              "value": 1940,
+              "fame": 2,
+              "status": "verified",
+              "source": "https://en.wikipedia.org/wiki/German_battleship_Bismarck"
+            },
+            "itemOn": "up",
+            "dItem": 33,
+            "dRival": 48
+          }
+        },
+        {
+          "ent": "shard",
+          "family": "shard",
+          "name": "The Shard",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the inauguration of the Shard",
+          "label": "Shard inaugurated",
+          "value": 2012,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.the-shard.com/news-events/news-events/2017/the-shard-five-years-on/",
+          "note": "Its viewing gallery opened in February 2013.",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "length",
+      "anchor": {
+        "ent": "shard",
+        "family": "shard",
+        "name": "The Shard",
+        "hint": "",
+        "clue": "",
+        "cat": "length",
+        "phrase": "the height of The Shard in London",
+        "label": "The Shard",
+        "value": 310,
+        "approx": false,
+        "status": "verified",
+        "source": "https://www.som.com/?p=8345",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "blackpooltower",
+          "family": "blackpooltower",
+          "name": "Blackpool Tower",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the height of Blackpool Tower",
+          "label": "Blackpool Tower height",
+          "value": 158,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.theblackpooltower.com/explore/about-us/tower-facts/",
+          "note": "",
+          "warmup": false,
+          "fame": 2
+        }
+      ]
+    }
+  ],
+  "warmUp": false,
+  "deepCut": true,
+  "deepCutAt": 3,
+  "num": 70
+}

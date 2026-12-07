@@ -1,0 +1,199 @@
+{
+  "seed": 538505,
+  "slack": 1,
+  "bridges": [
+    "monalisa",
+    "hmsvictory"
+  ],
+  "legs": [
+    {
+      "cat": "length",
+      "anchor": {
+        "ent": "rugbyball",
+        "family": "rugbyball",
+        "name": "A rugby ball",
+        "hint": "",
+        "clue": "",
+        "cat": "length",
+        "phrase": "the length of a rugby ball",
+        "label": "Rugby ball length",
+        "value": 0.29,
+        "approx": true,
+        "status": "verified",
+        "source": "https://passport.world.rugby/media/i0ejgzmf/ball_pressure_en.pdf",
+        "note": "The laws of rugby allow 280 to 300 mm.",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "sloth",
+          "family": "sloth",
+          "name": "A three-toed sloth",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the body length of a three-toed sloth",
+          "label": "Sloth length",
+          "value": 0.6,
+          "approx": true,
+          "status": "verified",
+          "source": "https://kids.britannica.com/students/article/sloth/277093",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "galapagos",
+          "family": "galapagos",
+          "name": "A Galapagos giant tortoise",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the shell length of a Galapagos giant tortoise",
+          "label": "Galapagos tortoise shell",
+          "value": 1.2,
+          "approx": true,
+          "status": "unchecked",
+          "source": "typical figure",
+          "note": "",
+          "warmup": false,
+          "fame": 2
+        },
+        {
+          "ent": "monalisa",
+          "family": "monalisa",
+          "name": "The Mona Lisa",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the height of the Mona Lisa",
+          "label": "Mona Lisa height",
+          "value": 0.77,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.louvre.fr/en/explore/the-palace/mona-lisa",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "date",
+      "anchor": {
+        "ent": "monalisa",
+        "family": "monalisa",
+        "name": "The Mona Lisa",
+        "hint": "",
+        "clue": "",
+        "cat": "date",
+        "phrase": "the start of the Mona Lisa",
+        "label": "Mona Lisa begun",
+        "value": 1503,
+        "approx": true,
+        "status": "verified",
+        "source": "https://www.louvre.fr/en/explore/the-palace/mona-lisa",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "declaration",
+          "family": "declaration",
+          "name": "The Declaration of Independence",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the US Declaration of Independence",
+          "label": "Declaration of Independence",
+          "value": 1776,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.teachervision.com/world-history/resource/3851.html",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "joan",
+          "family": "joan",
+          "name": "The execution of Joan of Arc",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the execution of Joan of Arc",
+          "label": "Joan of Arc executed",
+          "value": 1431,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.timeshighereducation.com/node/95465",
+          "note": "She was burned at the stake.",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "hmsvictory",
+          "family": "hmsvictory",
+          "name": "HMS Victory",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the launch of HMS Victory",
+          "label": "HMS Victory launched",
+          "value": 1765,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.rmg.co.uk/collections/objects/rmgc-object-66475",
+          "note": "She was Nelson's flagship at Trafalgar in 1805.",
+          "warmup": false,
+          "fame": 2
+        }
+      ]
+    },
+    {
+      "cat": "length",
+      "anchor": {
+        "ent": "hmsvictory",
+        "family": "hmsvictory",
+        "name": "HMS Victory",
+        "hint": "",
+        "clue": "",
+        "cat": "length",
+        "phrase": "the length of HMS Victory",
+        "label": "HMS Victory length",
+        "value": 69.34,
+        "approx": false,
+        "status": "verified",
+        "source": "https://en.wikipedia.org/wiki/HMS_Victory",
+        "note": "",
+        "warmup": false,
+        "fame": 2
+      },
+      "items": [
+        {
+          "ent": "pisa",
+          "family": "pisa",
+          "name": "The Leaning Tower of Pisa",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the height of the Leaning Tower of Pisa",
+          "label": "Pisa tower height",
+          "value": 56,
+          "approx": true,
+          "status": "verified",
+          "source": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa",
+          "note": "It leans because the ground under it is soft.",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    }
+  ],
+  "warmUp": false,
+  "deepCut": false,
+  "deepCutAt": -1,
+  "num": 68
+}
