@@ -1,0 +1,261 @@
+{
+  "seed": 649371,
+  "slack": 1,
+  "bridges": [
+    "shard",
+    "burj",
+    "b747",
+    "maglev"
+  ],
+  "legs": [
+    {
+      "cat": "count",
+      "anchor": {
+        "ent": "evergiven",
+        "family": "evergiven",
+        "name": "The Ever Given",
+        "hint": "the ship that blocked the Suez Canal in 2021",
+        "clue": "a container ship",
+        "cat": "count",
+        "phrase": "the number of 20-foot containers the Ever Given can carry",
+        "label": "Ever Given containers",
+        "value": 20124,
+        "approx": false,
+        "status": "verified",
+        "source": "https://en.wikipedia.org/wiki/Ever_Given",
+        "note": "",
+        "warmup": false,
+        "fame": 2
+      },
+      "items": [
+        {
+          "ent": "shard",
+          "family": "shard",
+          "name": "The Shard",
+          "hint": "",
+          "clue": "",
+          "cat": "count",
+          "phrase": "the number of glass panels on The Shard",
+          "label": "Shard glass panels",
+          "value": 11000,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.the-shard.com/about/",
+          "note": "They cover about 56,000 square metres.",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "length",
+      "anchor": {
+        "ent": "shard",
+        "family": "shard",
+        "name": "The Shard",
+        "hint": "",
+        "clue": "",
+        "cat": "length",
+        "phrase": "the height of The Shard in London",
+        "label": "The Shard",
+        "value": 310,
+        "approx": false,
+        "status": "verified",
+        "source": "https://www.som.com/?p=8345",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "burj",
+          "family": "burj",
+          "name": "The Burj Khalifa",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the height of the Burj Khalifa",
+          "label": "Burj Khalifa height",
+          "value": 828,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.som.com/?p=8345",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "count",
+      "anchor": {
+        "ent": "burj",
+        "family": "burj",
+        "name": "The Burj Khalifa",
+        "hint": "",
+        "clue": "",
+        "cat": "count",
+        "phrase": "the number of floors in the Burj Khalifa",
+        "label": "Burj Khalifa floors",
+        "value": 163,
+        "approx": false,
+        "status": "verified",
+        "source": "https://worldatlas.com/articles/which-buildings-have-the-highest-number-of-floors-in-the-world.html",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "b747",
+          "family": "b747",
+          "name": "The Boeing 747",
+          "hint": "",
+          "clue": "",
+          "cat": "count",
+          "phrase": "the typical number of seats in a three-class Boeing 747-400",
+          "label": "747-400 seats (typical)",
+          "value": 416,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.aircraft.com/aircraft/201008611/boeing-747-400",
+          "note": "In a two-class layout it seats 524.",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "date",
+      "anchor": {
+        "ent": "b747",
+        "family": "b747",
+        "name": "The Boeing 747",
+        "hint": "",
+        "clue": "",
+        "cat": "date",
+        "phrase": "the first flight of the Boeing 747",
+        "label": "747 first flight",
+        "value": 1969,
+        "approx": false,
+        "status": "verified",
+        "source": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-747-121",
+        "note": "It entered service with Pan Am on 22 January 1970.",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "lhc",
+          "family": "lhc",
+          "name": "The Large Hadron Collider",
+          "hint": "the world's largest particle collider",
+          "clue": "a particle accelerator at CERN",
+          "cat": "date",
+          "phrase": "the first beams circulating in the Large Hadron Collider",
+          "label": "LHC first beams",
+          "value": 2008,
+          "approx": false,
+          "status": "verified",
+          "source": "https://lhc-machine-outreach.web.cern.ch",
+          "note": "A magnet fault stopped it nine days later.",
+          "warmup": false,
+          "fame": 2,
+          "closer": {
+            "rival": {
+              "ent": "panama",
+              "family": "panama",
+              "name": "The Panama Canal",
+              "label": "Panama Canal opens",
+              "phrase": "the opening of the Panama Canal",
+              "value": 1914,
+              "fame": 2,
+              "status": "verified",
+              "source": "https://en.wikipedia.org/wiki/Panama_Canal"
+            },
+            "itemOn": "up",
+            "dItem": 39,
+            "dRival": 55
+          }
+        },
+        {
+          "ent": "maglev",
+          "family": "maglev",
+          "name": "The record maglev train",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the maglev train's 603 km/h record run",
+          "label": "Maglev record run",
+          "value": 2015,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.blick.ch/fr/monde/plus-haut-plus-vite-plus-loin-les-11-machines-les-plus-rapides-du-monde-id18312982.html",
+          "note": "",
+          "warmup": false,
+          "fame": 2
+        }
+      ]
+    },
+    {
+      "cat": "speed",
+      "anchor": {
+        "ent": "maglev",
+        "family": "maglev",
+        "name": "The record maglev train",
+        "hint": "",
+        "clue": "",
+        "cat": "speed",
+        "phrase": "the speed record of a maglev train",
+        "label": "Maglev train record",
+        "value": 603,
+        "approx": false,
+        "status": "verified",
+        "source": "https://www.blick.ch/fr/monde/plus-haut-plus-vite-plus-loin-les-11-machines-les-plus-rapides-du-monde-id18312982.html",
+        "note": "Japan's L0 Series set it in April 2015.",
+        "warmup": false,
+        "fame": 2
+      },
+      "items": [
+        {
+          "ent": "f1car",
+          "family": "f1car",
+          "name": "A Formula 1 car",
+          "hint": "the fastest speed ever recorded in an F1 race",
+          "clue": "a racing car",
+          "cat": "speed",
+          "phrase": "the highest speed recorded by a Formula 1 car in a Grand Prix",
+          "label": "F1 record speed",
+          "value": 372.5,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.williamsf1.com/posts/253b1dc5-aee9-4d3b-b720-8e30f3a83093/how-fast-can-an-f1-car-go",
+          "note": "Valtteri Bottas hit it in a Williams at the 2016 Mexican Grand Prix.",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "cyclist",
+          "family": "cyclist",
+          "name": "The bicycle speed record",
+          "hint": "a woman cyclist in the slipstream of a dragster",
+          "clue": "a cycling record",
+          "cat": "speed",
+          "phrase": "the world record speed on a bicycle, set riding behind a dragster",
+          "label": "Bicycle speed record",
+          "value": 296,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.guinnessworldrecords.com/world-records/541331-fastest-bicycle-speed-in-slipstream-overall",
+          "note": "Denise Mueller-Korenek set it on the Bonneville Salt Flats on 16 September 2018.",
+          "warmup": false,
+          "fame": 1
+        }
+      ]
+    }
+  ],
+  "warmUp": false,
+  "deepCut": true,
+  "deepCutAt": 6,
+  "num": 82
+}

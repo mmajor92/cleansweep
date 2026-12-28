@@ -1,0 +1,231 @@
+{
+  "seed": 681047,
+  "slack": 1,
+  "bridges": [
+    "qm2",
+    "evergiven"
+  ],
+  "legs": [
+    {
+      "cat": "weight",
+      "anchor": {
+        "ent": "bismarck",
+        "family": "bismarck",
+        "name": "The battleship Bismarck",
+        "hint": "one of the largest battleships Germany ever built",
+        "clue": "a German battleship from World War II",
+        "cat": "weight",
+        "phrase": "the full-load displacement of the battleship Bismarck",
+        "label": "Bismarck, full load",
+        "value": 50300000,
+        "approx": true,
+        "status": "verified",
+        "source": "https://en.wikipedia.org/wiki/German_battleship_Bismarck",
+        "note": "That was well over the 35,000 tons the naval treaty allowed.",
+        "warmup": false,
+        "fame": 2
+      },
+      "items": [
+        {
+          "ent": "qm2",
+          "family": "qm2",
+          "name": "Queen Mary 2",
+          "hint": "",
+          "clue": "",
+          "cat": "weight",
+          "phrase": "the weight of Queen Mary 2 (her displacement)",
+          "label": "Queen Mary 2 displacement",
+          "value": 76000000,
+          "approx": true,
+          "status": "verified",
+          "source": "https://store.titanichistoricalsociety.org/product/queen-mary-2-the-greatest-ocean-liner-of-our-time/",
+          "note": "Some sources give 79,287 tonnes. Her gross tonnage of about 150,000 measures volume, not weight.",
+          "warmup": false,
+          "fame": 2
+        }
+      ]
+    },
+    {
+      "cat": "speed",
+      "anchor": {
+        "ent": "qm2",
+        "family": "qm2",
+        "name": "Queen Mary 2",
+        "hint": "",
+        "clue": "",
+        "cat": "speed",
+        "phrase": "the top speed of Queen Mary 2",
+        "label": "Queen Mary 2 top speed",
+        "value": 56,
+        "approx": true,
+        "status": "verified",
+        "source": "https://en.wikipedia.org/wiki/Queen_Mary_2",
+        "note": "That is 30 knots.",
+        "warmup": false,
+        "fame": 2
+      },
+      "items": [
+        {
+          "ent": "evergiven",
+          "family": "evergiven",
+          "name": "The Ever Given",
+          "hint": "the ship that blocked the Suez Canal in 2021",
+          "clue": "a container ship",
+          "cat": "speed",
+          "phrase": "the top speed of the Ever Given",
+          "label": "Ever Given top speed",
+          "value": 42.2,
+          "approx": false,
+          "status": "verified",
+          "source": "https://en.wikipedia.org/wiki/Ever_Given",
+          "note": "",
+          "warmup": false,
+          "fame": 2
+        }
+      ]
+    },
+    {
+      "cat": "date",
+      "anchor": {
+        "ent": "evergiven",
+        "family": "evergiven",
+        "name": "The Ever Given",
+        "hint": "the ship that blocked the Suez Canal in 2021",
+        "clue": "a container ship",
+        "cat": "date",
+        "phrase": "the completion of the Ever Given",
+        "label": "Ever Given completed",
+        "value": 2018,
+        "approx": false,
+        "status": "verified",
+        "source": "https://en.wikipedia.org/wiki/Ever_Given",
+        "note": "It was launched in May 2018 and completed in September 2018.",
+        "warmup": false,
+        "fame": 2
+      },
+      "items": [
+        {
+          "ent": "millau",
+          "family": "millau",
+          "name": "The Millau Viaduct",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the opening of the Millau Viaduct",
+          "label": "Millau Viaduct opens",
+          "value": 2004,
+          "approx": false,
+          "status": "wikidata",
+          "source": "https://www.wikidata.org/wiki/Q99236",
+          "note": "",
+          "warmup": false,
+          "fame": 2
+        },
+        {
+          "ent": "sydneyoperahouse",
+          "family": "sydneyoperahouse",
+          "name": "The Sydney Opera House",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the opening of the Sydney Opera House",
+          "label": "Sydney Opera House opens",
+          "value": 1973,
+          "approx": false,
+          "status": "verified",
+          "source": "https://en.wikipedia.org/wiki/Sydney_Opera_House",
+          "note": "Queen Elizabeth II opened it, 16 years after the design was chosen.",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "tiger1",
+          "family": "tiger1",
+          "name": "The Tiger I tank",
+          "hint": "a famous German heavy tank of World War II",
+          "clue": "a German heavy tank from World War II",
+          "cat": "date",
+          "phrase": "the Tiger I tank entering service",
+          "label": "Tiger I enters service",
+          "value": 1942,
+          "approx": false,
+          "status": "verified",
+          "source": "https://en.wikipedia.org/wiki/Tiger_I",
+          "note": "It first fought in Tunisia in late 1942.",
+          "warmup": false,
+          "fame": 2,
+          "closer": {
+            "rival": {
+              "ent": "bugatti",
+              "family": "bugatti",
+              "name": "The Bugatti Chiron",
+              "label": "Bugatti record run",
+              "phrase": "the Bugatti Chiron's 490 km/h record run",
+              "value": 2019,
+              "fame": 2,
+              "status": "verified",
+              "source": "https://www.xataka.com/energia/thrust-ssc-a-393-044-km-h-sonda-parker-vehiculos-rapidos-hechos-hombre-sus-record-velocidad"
+            },
+            "itemOn": "down",
+            "dItem": 31,
+            "dRival": 46
+          }
+        },
+        {
+          "ent": "iss",
+          "family": "iss",
+          "name": "The International Space Station",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the launch of the first International Space Station module",
+          "label": "First ISS module launched",
+          "value": 1998,
+          "approx": false,
+          "status": "verified",
+          "source": "https://simple.wikipedia.com/wiki/ISS",
+          "note": "The Zarya module launched on 20 November 1998.",
+          "warmup": false,
+          "fame": 3,
+          "closer": {
+            "rival": {
+              "ent": "bigbellbell",
+              "family": "bigbellbell",
+              "name": "The bell called Big Ben",
+              "label": "Big Ben bell cast",
+              "phrase": "the casting of the bell called Big Ben",
+              "value": 1858,
+              "fame": 2,
+              "status": "verified",
+              "source": "https://www.parliament.uk/about/living-heritage/building/palace/big-ben/facts-figures/"
+            },
+            "itemOn": "up",
+            "dItem": 56,
+            "dRival": 84
+          }
+        },
+        {
+          "ent": "ussr",
+          "family": "ussr",
+          "name": "The dissolution of the Soviet Union",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the dissolution of the Soviet Union",
+          "label": "Soviet Union dissolves",
+          "value": 1991,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.history.com/a-year-in-history/1991",
+          "note": "The Soviet Union broke up into 15 separate states.",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    }
+  ],
+  "warmUp": false,
+  "deepCut": false,
+  "deepCutAt": -1,
+  "num": 86
+}

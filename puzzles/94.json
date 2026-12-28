@@ -1,0 +1,215 @@
+{
+  "seed": 744399,
+  "slack": 1,
+  "bridges": [
+    "dartboard",
+    "dc3"
+  ],
+  "legs": [
+    {
+      "cat": "length",
+      "anchor": {
+        "ent": "polarbear",
+        "family": "polarbear",
+        "name": "A male polar bear",
+        "hint": "",
+        "clue": "",
+        "cat": "length",
+        "phrase": "the body length of a male polar bear",
+        "label": "Polar bear length",
+        "value": 2.5,
+        "approx": true,
+        "status": "verified",
+        "source": "https://www.britannica.com/animal/polar-bear",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "rosetta",
+          "family": "rosetta",
+          "name": "The Rosetta Stone",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the height of the Rosetta Stone",
+          "label": "Rosetta Stone height",
+          "value": 1.12,
+          "approx": true,
+          "status": "verified",
+          "source": "https://en.wikipedia.org/wiki/Rosetta_Stone",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "dartboard",
+          "family": "dartboard",
+          "name": "A dartboard",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the diameter of a dartboard",
+          "label": "Dartboard diameter",
+          "value": 0.451,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.dimensions.com/element/dartboard",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "count",
+      "anchor": {
+        "ent": "dartboard",
+        "family": "dartboard",
+        "name": "A dartboard",
+        "hint": "",
+        "clue": "",
+        "cat": "count",
+        "phrase": "the number of numbered segments on a dartboard",
+        "label": "Dartboard segments",
+        "value": 20,
+        "approx": false,
+        "status": "verified",
+        "source": "https://www.pdc.tv/rules-darts",
+        "note": "They are numbered 1 to 20.",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "monopoly",
+          "family": "monopoly",
+          "name": "A Monopoly board",
+          "hint": "the board game with Mayfair and Old Kent Road",
+          "clue": "a famous board game",
+          "cat": "count",
+          "phrase": "the number of spaces on a Monopoly board",
+          "label": "Monopoly board spaces",
+          "value": 40,
+          "approx": false,
+          "status": "verified",
+          "source": "https://toytales.ca/monopoly-turns-80",
+          "note": "A standard game has 28 properties.",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "routemaster",
+          "family": "routemaster",
+          "name": "A Routemaster double-decker bus",
+          "hint": "the open-platform red bus that served London until 2005",
+          "clue": "London's classic red double-decker bus",
+          "cat": "count",
+          "phrase": "the number of seats on a Routemaster double-decker bus",
+          "label": "Routemaster seats",
+          "value": 64,
+          "approx": false,
+          "status": "verified",
+          "source": "https://en.wikipedia.org/wiki/AEC_Routemaster",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "teeth",
+          "family": "teeth",
+          "name": "Adult teeth",
+          "hint": "",
+          "clue": "",
+          "cat": "count",
+          "phrase": "the number of teeth in a full adult set",
+          "label": "Adult teeth",
+          "value": 32,
+          "approx": false,
+          "status": "definitional",
+          "source": "definition",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "dc3",
+          "family": "dc3",
+          "name": "The Douglas DC-3",
+          "hint": "the twin-engine airliner that made air travel pay in the 1930s",
+          "clue": "a twin-engine propeller airliner from the 1930s",
+          "cat": "count",
+          "phrase": "the typical number of passengers in a Douglas DC-3",
+          "label": "DC-3 passengers (typical)",
+          "value": 21,
+          "approx": false,
+          "status": "verified",
+          "source": "https://ingeniumcanada.org/artifact/douglas-dc-3",
+          "note": "It could carry up to 32.",
+          "warmup": false,
+          "fame": 2
+        }
+      ]
+    },
+    {
+      "cat": "date",
+      "anchor": {
+        "ent": "dc3",
+        "family": "dc3",
+        "name": "The Douglas DC-3",
+        "hint": "the twin-engine airliner that made air travel pay in the 1930s",
+        "clue": "a twin-engine propeller airliner from the 1930s",
+        "cat": "date",
+        "phrase": "the first flight of the Douglas DC-3",
+        "label": "DC-3 first flight",
+        "value": 1935,
+        "approx": false,
+        "status": "verified",
+        "source": "https://en.wikipedia.org/wiki/Douglas_DC-3",
+        "note": "It first flew on 17 December 1935, 32 years to the day after the Wright brothers.",
+        "warmup": false,
+        "fame": 2
+      },
+      "items": [
+        {
+          "ent": "towerbridge",
+          "family": "towerbridge",
+          "name": "Tower Bridge",
+          "hint": "the bascule bridge people often mistake for London Bridge",
+          "clue": "a bridge over a river in London",
+          "cat": "date",
+          "phrase": "the opening of Tower Bridge",
+          "label": "Tower Bridge opens",
+          "value": 1894,
+          "approx": false,
+          "status": "verified",
+          "source": "https://indarch.mtu.edu/node/127",
+          "note": "It opened on 30 June 1894.",
+          "warmup": false,
+          "fame": 3,
+          "closer": {
+            "rival": {
+              "ent": "channeltunnel",
+              "family": "channeltunnel",
+              "name": "The Channel Tunnel",
+              "label": "Channel Tunnel opens",
+              "phrase": "the opening of the Channel Tunnel",
+              "value": 1994,
+              "fame": 2,
+              "status": "verified",
+              "source": "https://www.railtarget.eu/technologies-and-infrastructure/longest-train-tunnels-world-underground-marvels-10067.html"
+            },
+            "itemOn": "down",
+            "dItem": 41,
+            "dRival": 59
+          }
+        }
+      ]
+    }
+  ],
+  "warmUp": false,
+  "deepCut": false,
+  "deepCutAt": -1,
+  "num": 94
+}

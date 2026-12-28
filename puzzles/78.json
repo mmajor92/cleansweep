@@ -1,0 +1,199 @@
+{
+  "seed": 617695,
+  "slack": 1,
+  "bridges": [
+    "taipei101",
+    "horse"
+  ],
+  "legs": [
+    {
+      "cat": "date",
+      "anchor": {
+        "ent": "an225",
+        "family": "an225",
+        "name": "The Antonov An-225 Mriya",
+        "hint": "the heaviest aircraft ever built",
+        "clue": "a Ukrainian six-engine cargo plane",
+        "cat": "date",
+        "phrase": "the first flight of the Antonov An-225 Mriya",
+        "label": "An-225 first flight",
+        "value": 1988,
+        "approx": false,
+        "status": "verified",
+        "source": "https://aerospaceweb.org/aircraft/transport-m/an225/",
+        "note": "Only one was ever finished. It was destroyed in February 2022.",
+        "warmup": false,
+        "fame": 2
+      },
+      "items": [
+        {
+          "ent": "taipei101",
+          "family": "taipei101",
+          "name": "Taipei 101",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the opening of Taipei 101",
+          "label": "Taipei 101 opens",
+          "value": 2004,
+          "approx": false,
+          "status": "verified",
+          "source": "https://en.wikipedia.org/wiki/Taipei_101",
+          "note": "It was the tallest building in the world until 2010.",
+          "warmup": false,
+          "fame": 2
+        }
+      ]
+    },
+    {
+      "cat": "speed",
+      "anchor": {
+        "ent": "taipei101",
+        "family": "taipei101",
+        "name": "Taipei 101",
+        "hint": "",
+        "clue": "",
+        "cat": "speed",
+        "phrase": "the speed of the express elevators in Taipei 101",
+        "label": "Taipei 101 elevator speed",
+        "value": 60.6,
+        "approx": false,
+        "status": "verified",
+        "source": "https://en.wikipedia.org/wiki/Taipei_101",
+        "note": "They reach the 89th floor in 37 seconds.",
+        "warmup": false,
+        "fame": 2
+      },
+      "items": [
+        {
+          "ent": "greyhound",
+          "family": "greyhound",
+          "name": "A greyhound",
+          "hint": "the fastest dog breed",
+          "clue": "a racing dog",
+          "cat": "speed",
+          "phrase": "the top speed of a greyhound",
+          "label": "Greyhound top speed",
+          "value": 72,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.dogster.com/lifestyle/how-fast-can-greyhounds-run",
+          "note": "That is about 45 mph, the fastest of any dog breed.",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "greatwhite",
+          "family": "greatwhite",
+          "name": "A great white shark",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the top speed of a great white shark",
+          "label": "Great white top speed",
+          "value": 50,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.ifaw.org/au/animals/great-white-sharks",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "sperm",
+          "family": "sperm",
+          "name": "A sperm whale",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the top burst speed of a sperm whale",
+          "label": "Sperm whale top speed",
+          "value": 37,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.britannica.com/animal/sperm-whale",
+          "note": "",
+          "warmup": false,
+          "fame": 2
+        },
+        {
+          "ent": "bismarck",
+          "family": "bismarck",
+          "name": "The battleship Bismarck",
+          "hint": "one of the largest battleships Germany ever built",
+          "clue": "a German battleship from World War II",
+          "cat": "speed",
+          "phrase": "the speed of the battleship Bismarck on her sea trials",
+          "label": "Bismarck trial speed",
+          "value": 55.58,
+          "approx": false,
+          "status": "verified",
+          "source": "https://en.wikipedia.org/wiki/German_battleship_Bismarck",
+          "note": "That is 30.01 knots. Her design speed was 29.",
+          "warmup": false,
+          "fame": 2
+        },
+        {
+          "ent": "horse",
+          "family": "horse",
+          "name": "A horse",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the top galloping speed of a horse",
+          "label": "Horse top speed",
+          "value": 70,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.vercalendario.info/en/what/guinness-records-for-fastest_speed_for_a_race_horse.html",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "length",
+      "anchor": {
+        "ent": "horse",
+        "family": "horse",
+        "name": "A horse",
+        "hint": "",
+        "clue": "",
+        "cat": "length",
+        "phrase": "the height of a horse at the shoulder",
+        "label": "Horse height at the shoulder",
+        "value": 1.6,
+        "approx": true,
+        "status": "unchecked",
+        "source": "typical figure",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "bigben",
+          "family": "bigben",
+          "name": "Big Ben's bell height",
+          "hint": "the Great Bell, which is Big Ben itself",
+          "clue": "part of London's most famous clock",
+          "cat": "length",
+          "phrase": "the height of the Big Ben bell",
+          "label": "Big Ben bell height",
+          "value": 2.2,
+          "approx": false,
+          "status": "verified",
+          "source": "https://en.wikipedia.org/wiki/Big_Ben",
+          "note": "",
+          "warmup": false,
+          "fame": 1
+        }
+      ]
+    }
+  ],
+  "warmUp": false,
+  "deepCut": true,
+  "deepCutAt": 6,
+  "num": 78
+}
