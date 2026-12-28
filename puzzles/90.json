@@ -1,0 +1,222 @@
+{
+  "seed": 712723,
+  "slack": 1,
+  "bridges": [
+    "piano",
+    "spirit",
+    "shuttle"
+  ],
+  "legs": [
+    {
+      "cat": "count",
+      "anchor": {
+        "ent": "commons",
+        "family": "commons",
+        "name": "The House of Commons",
+        "hint": "the elected chamber of the UK Parliament",
+        "clue": "a parliament",
+        "cat": "count",
+        "phrase": "the number of MPs in the House of Commons",
+        "label": "House of Commons MPs",
+        "value": 650,
+        "approx": false,
+        "status": "verified",
+        "source": "https://en.wikipedia.org/wiki/Number_of_Westminster_MPs",
+        "note": "There is one MP for each constituency.",
+        "warmup": false,
+        "fame": 2
+      },
+      "items": [
+        {
+          "ent": "scrabble",
+          "family": "scrabble",
+          "name": "A Scrabble board",
+          "hint": "",
+          "clue": "",
+          "cat": "count",
+          "phrase": "the number of squares on a Scrabble board",
+          "label": "Scrabble squares",
+          "value": 225,
+          "approx": false,
+          "status": "definitional",
+          "source": "definition",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "piano",
+          "family": "piano",
+          "name": "A piano",
+          "hint": "",
+          "clue": "",
+          "cat": "count",
+          "phrase": "the number of keys on a standard piano",
+          "label": "Piano keys",
+          "value": 88,
+          "approx": false,
+          "status": "definitional",
+          "source": "definition",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "weight",
+      "anchor": {
+        "ent": "piano",
+        "family": "piano",
+        "name": "A piano",
+        "hint": "",
+        "clue": "",
+        "cat": "weight",
+        "phrase": "the weight of a Steinway concert grand piano (the Model D)",
+        "label": "Concert grand weight",
+        "value": 480,
+        "approx": true,
+        "status": "verified",
+        "source": "https://en.wikipedia.org/wiki/Steinway_D-274",
+        "note": "That is about 1,060 pounds.",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "spirit",
+          "family": "spirit",
+          "name": "The Spirit of St. Louis",
+          "hint": "Lindbergh's plane for the first solo nonstop Atlantic crossing",
+          "clue": "Charles Lindbergh's 1927 monoplane",
+          "cat": "weight",
+          "phrase": "the empty weight of the Spirit of St. Louis",
+          "label": "Spirit of St. Louis, empty",
+          "value": 975,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.pbs.org/wgbh/americanexperience/features/lindbergh-spirit-st-louis",
+          "note": "That is 2,150 pounds.",
+          "warmup": false,
+          "fame": 2
+        }
+      ]
+    },
+    {
+      "cat": "count",
+      "anchor": {
+        "ent": "spirit",
+        "family": "spirit",
+        "name": "The Spirit of St. Louis",
+        "hint": "Lindbergh's plane for the first solo nonstop Atlantic crossing",
+        "clue": "Charles Lindbergh's 1927 monoplane",
+        "cat": "count",
+        "phrase": "the number of flights the Spirit of St. Louis made",
+        "label": "Spirit of St. Louis flights",
+        "value": 174,
+        "approx": false,
+        "status": "verified",
+        "source": "https://www.thisdayinaviation.com/?p=47306",
+        "note": "Together they added up to about 489 hours in the air.",
+        "warmup": false,
+        "fame": 2
+      },
+      "items": [
+        {
+          "ent": "shuttle",
+          "family": "shuttle",
+          "name": "The Space Shuttle",
+          "hint": "",
+          "clue": "",
+          "cat": "count",
+          "phrase": "the number of Space Shuttle missions flown",
+          "label": "Space Shuttle missions",
+          "value": 135,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.thisdayinaviation.com/tag/kennedy-space-center/page/2/",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "speed",
+      "anchor": {
+        "ent": "shuttle",
+        "family": "shuttle",
+        "name": "The Space Shuttle",
+        "hint": "",
+        "clue": "",
+        "cat": "speed",
+        "phrase": "the speed of the Space Shuttle in orbit",
+        "label": "Space Shuttle orbital speed",
+        "value": 28000,
+        "approx": true,
+        "status": "verified",
+        "source": "https://www3.nasa.gov/centers/kennedy/pdf/566306main_shuttle-era-facts.pdf",
+        "note": "That is about 17,500 miles per hour.",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "pioneer10",
+          "family": "pioneer10",
+          "name": "Pioneer 10",
+          "hint": "the first spacecraft to fly past Jupiter",
+          "clue": "an American space probe",
+          "cat": "speed",
+          "phrase": "the speed of Pioneer 10 as it left Earth",
+          "label": "Pioneer 10 launch speed",
+          "value": 51700,
+          "approx": true,
+          "status": "verified",
+          "source": "https://aas.org/posts/news/2023/11/month-astronomical-history-november-2023",
+          "note": "It was the fastest human-made object to leave Earth at the time.",
+          "warmup": false,
+          "fame": 1
+        },
+        {
+          "ent": "planetvenus",
+          "family": "planetvenus",
+          "name": "Venus",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the average orbital speed of Venus",
+          "label": "Venus orbital speed",
+          "value": 126000,
+          "approx": true,
+          "status": "verified",
+          "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "planetmars",
+          "family": "planetmars",
+          "name": "Mars",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the average orbital speed of Mars",
+          "label": "Mars orbital speed",
+          "value": 86800,
+          "approx": true,
+          "status": "verified",
+          "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    }
+  ],
+  "warmUp": false,
+  "deepCut": true,
+  "deepCutAt": 4,
+  "num": 90
+}

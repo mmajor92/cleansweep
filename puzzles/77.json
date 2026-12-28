@@ -1,0 +1,199 @@
+{
+  "seed": 609776,
+  "slack": 1,
+  "bridges": [
+    "housefly",
+    "honeybee"
+  ],
+  "legs": [
+    {
+      "cat": "speed",
+      "anchor": {
+        "ent": "human",
+        "family": "human",
+        "name": "An average adult human",
+        "hint": "",
+        "clue": "",
+        "cat": "speed",
+        "phrase": "the walking speed of an average adult human",
+        "label": "Walking speed",
+        "value": 5,
+        "approx": true,
+        "status": "verified",
+        "source": "https://www.youtube.com/shorts/DNIWTI9rBxo",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "lrv",
+          "family": "lrv",
+          "name": "The Apollo Lunar Roving Vehicle",
+          "hint": "the electric buggy driven on the Moon",
+          "clue": "a vehicle used on the Moon",
+          "cat": "speed",
+          "phrase": "the top speed of the Apollo Lunar Roving Vehicle",
+          "label": "Lunar rover top speed",
+          "value": 13,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.nasa.gov/history/alsj/lrv.html",
+          "note": "",
+          "warmup": false,
+          "fame": 2
+        },
+        {
+          "ent": "segway",
+          "family": "segway",
+          "name": "A Segway i2",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the top speed of a Segway i2",
+          "label": "Segway top speed",
+          "value": 20,
+          "approx": false,
+          "status": "verified",
+          "source": "https://segway.ch/en/produkte/i2",
+          "note": "It balances itself and is steered by leaning.",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "housefly",
+          "family": "housefly",
+          "name": "A housefly",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the top speed of a housefly",
+          "label": "Housefly top speed",
+          "value": 7,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.sciencefocus.com/nature/how-fast-can-a-housefly-fly",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "length",
+      "anchor": {
+        "ent": "housefly",
+        "family": "housefly",
+        "name": "A housefly",
+        "hint": "",
+        "clue": "",
+        "cat": "length",
+        "phrase": "the length of a housefly",
+        "label": "Housefly length",
+        "value": 0.007,
+        "approx": true,
+        "status": "verified",
+        "source": "https://www.britannica.com/animal/housefly",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "tencent",
+          "family": "tencent",
+          "name": "A 10 euro cent coin",
+          "hint": "a euro coin worth ten cents",
+          "clue": "a euro coin",
+          "cat": "length",
+          "phrase": "the diameter of a 10 euro cent coin",
+          "label": "10 euro cent diameter",
+          "value": 0.01975,
+          "approx": false,
+          "status": "unchecked",
+          "source": "ECB specification",
+          "note": "",
+          "warmup": false,
+          "fame": 2
+        },
+        {
+          "ent": "onepound",
+          "family": "onepound",
+          "name": "A £1 coin",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the diameter of a £1 coin",
+          "label": "£1 coin diameter",
+          "value": 0.02343,
+          "approx": false,
+          "status": "unchecked",
+          "source": "Royal Mint specification",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "honeybee",
+          "family": "honeybee",
+          "name": "A honey bee",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the length of a honey bee",
+          "label": "Honey bee length",
+          "value": 0.015,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.bbka.org.uk/fascinating-facts-about-honey-bees",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "speed",
+      "anchor": {
+        "ent": "honeybee",
+        "family": "honeybee",
+        "name": "A honey bee",
+        "hint": "",
+        "clue": "",
+        "cat": "speed",
+        "phrase": "the top speed of a honey bee",
+        "label": "Honey bee top speed",
+        "value": 24,
+        "approx": true,
+        "status": "verified",
+        "source": "https://www.bbka.org.uk/fascinating-facts-about-honey-bees",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "moose",
+          "family": "moose",
+          "name": "A moose",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the top speed of a moose",
+          "label": "Moose top speed",
+          "value": 56,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.britannica.com/summary/moose-mammal",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    }
+  ],
+  "warmUp": false,
+  "deepCut": false,
+  "deepCutAt": -1,
+  "num": 77
+}

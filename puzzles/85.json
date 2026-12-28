@@ -1,0 +1,222 @@
+{
+  "seed": 673128,
+  "slack": 1,
+  "bridges": [
+    "channeltunnel",
+    "lhc",
+    "sputnik1"
+  ],
+  "legs": [
+    {
+      "cat": "date",
+      "anchor": {
+        "ent": "titanic",
+        "family": "titanic",
+        "name": "The Titanic",
+        "hint": "",
+        "clue": "",
+        "cat": "date",
+        "phrase": "the sinking of the Titanic",
+        "label": "Titanic sinks",
+        "value": 1912,
+        "approx": false,
+        "status": "verified",
+        "source": "https://wikieyetracking.di.unito.it/wpcd/wp/r/RMS_Titanic.htm",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "pearlharbor",
+          "family": "pearlharbor",
+          "name": "The attack on Pearl Harbor",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the attack on Pearl Harbor",
+          "label": "Attack on Pearl Harbor",
+          "value": 1941,
+          "approx": false,
+          "status": "verified",
+          "source": "https://digfir-published.macmillanusa.com/hewittlawson1e/hewittlawson1e_ch23_41.html",
+          "note": "Japan attacked the US naval base on 7 December.",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "channeltunnel",
+          "family": "channeltunnel",
+          "name": "The Channel Tunnel",
+          "hint": "the rail tunnel between England and France",
+          "clue": "a rail tunnel between two countries",
+          "cat": "date",
+          "phrase": "the opening of the Channel Tunnel",
+          "label": "Channel Tunnel opens",
+          "value": 1994,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.railtarget.eu/technologies-and-infrastructure/longest-train-tunnels-world-underground-marvels-10067.html",
+          "note": "",
+          "warmup": false,
+          "fame": 2
+        }
+      ]
+    },
+    {
+      "cat": "length",
+      "anchor": {
+        "ent": "channeltunnel",
+        "family": "channeltunnel",
+        "name": "The Channel Tunnel",
+        "hint": "the rail tunnel between England and France",
+        "clue": "a rail tunnel between two countries",
+        "cat": "length",
+        "phrase": "the length of the Channel Tunnel",
+        "label": "Channel Tunnel length",
+        "value": 50450,
+        "approx": false,
+        "status": "verified",
+        "source": "https://en.wikipedia.org/wiki/List_of_longest_railway_tunnels",
+        "note": "38 km of it runs under the sea.",
+        "warmup": false,
+        "fame": 2
+      },
+      "items": [
+        {
+          "ent": "lhc",
+          "family": "lhc",
+          "name": "The Large Hadron Collider",
+          "hint": "the world's largest particle collider",
+          "clue": "a particle accelerator at CERN",
+          "cat": "length",
+          "phrase": "the circumference of the Large Hadron Collider",
+          "label": "LHC circumference",
+          "value": 26659,
+          "approx": false,
+          "status": "verified",
+          "source": "https://en.wikipedia.org/wiki/Large_Hadron_Collider",
+          "note": "It sits in a tunnel as deep as 175 m under the France-Switzerland border.",
+          "warmup": false,
+          "fame": 2
+        }
+      ]
+    },
+    {
+      "cat": "count",
+      "anchor": {
+        "ent": "lhc",
+        "family": "lhc",
+        "name": "The Large Hadron Collider",
+        "hint": "the world's largest particle collider",
+        "clue": "a particle accelerator at CERN",
+        "cat": "count",
+        "phrase": "the maximum number of proton bunches per beam in the Large Hadron Collider",
+        "label": "LHC bunches per beam",
+        "value": 2808,
+        "approx": false,
+        "status": "verified",
+        "source": "https://en.wikipedia.org/wiki/Large_Hadron_Collider",
+        "note": "Each bunch holds about 115 billion protons.",
+        "warmup": false,
+        "fame": 2
+      },
+      "items": [
+        {
+          "ent": "eiffel",
+          "family": "eiffel",
+          "name": "The Eiffel Tower",
+          "hint": "",
+          "clue": "",
+          "cat": "count",
+          "phrase": "the number of steps to the top of the Eiffel Tower",
+          "label": "Eiffel Tower steps",
+          "value": 1665,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.wral.com/eiffel-tower-fast-facts/21522017/",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "londoneye",
+          "family": "londoneye",
+          "name": "The London Eye",
+          "hint": "",
+          "clue": "",
+          "cat": "count",
+          "phrase": "the number of passengers the London Eye can carry per rotation",
+          "label": "London Eye capacity",
+          "value": 800,
+          "approx": false,
+          "status": "verified",
+          "source": "https://dev.bookbrowse.com/mag/btb/index.cfm/book_number/2090/the-london-eye-mystery",
+          "note": "That is 32 capsules of 25 people.",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "sputnik1",
+          "family": "sputnik1",
+          "name": "Sputnik 1",
+          "hint": "",
+          "clue": "",
+          "cat": "count",
+          "phrase": "the number of orbits Sputnik 1 made",
+          "label": "Sputnik 1 orbits",
+          "value": 1440,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.thisdayinaviation.com/tag/tyuratam/page/2/",
+          "note": "It burned up on 4 January 1958.",
+          "warmup": false,
+          "fame": 2
+        }
+      ]
+    },
+    {
+      "cat": "weight",
+      "anchor": {
+        "ent": "sputnik1",
+        "family": "sputnik1",
+        "name": "Sputnik 1",
+        "hint": "",
+        "clue": "",
+        "cat": "weight",
+        "phrase": "the mass of Sputnik 1",
+        "label": "Sputnik 1 mass",
+        "value": 83.6,
+        "approx": false,
+        "status": "verified",
+        "source": "https://www.nasa.gov/history/sputnik/14.html",
+        "note": "",
+        "warmup": false,
+        "fame": 2
+      },
+      "items": [
+        {
+          "ent": "human",
+          "family": "human",
+          "name": "An average adult human",
+          "hint": "",
+          "clue": "",
+          "cat": "weight",
+          "phrase": "the average weight of an adult human, worldwide",
+          "label": "Average adult weight",
+          "value": 62,
+          "approx": true,
+          "status": "verified",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3408332/",
+          "note": "A 2012 study put the world's adults at 62 kg on average.",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    }
+  ],
+  "warmUp": false,
+  "deepCut": false,
+  "deepCutAt": -1,
+  "num": 85
+}

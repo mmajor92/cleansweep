@@ -1,0 +1,199 @@
+{
+  "seed": 696885,
+  "slack": 1,
+  "bridges": [
+    "tutmask",
+    "seaotter"
+  ],
+  "legs": [
+    {
+      "cat": "date",
+      "anchor": {
+        "ent": "greatwall",
+        "family": "greatwall",
+        "name": "The Great Wall of China",
+        "hint": "",
+        "clue": "",
+        "cat": "date",
+        "phrase": "the start of building the Great Wall of China",
+        "label": "Great Wall begun",
+        "value": -220,
+        "approx": true,
+        "status": "unchecked",
+        "source": "traditional date",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "colosseum",
+          "family": "colosseum",
+          "name": "The Colosseum",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the opening of the Colosseum",
+          "label": "Colosseum opens",
+          "value": 80,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.worldhistory.org/Colosseum/.md",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "charlemagne",
+          "family": "charlemagne",
+          "name": "The coronation of Charlemagne",
+          "hint": "the Frankish king crowned emperor by the Pope",
+          "clue": "a crowning in Rome",
+          "cat": "date",
+          "phrase": "the coronation of Charlemagne as emperor",
+          "label": "Charlemagne crowned",
+          "value": 800,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.nga.gov/features/byzantine/byzantine-empire-chronology-.html",
+          "note": "Pope Leo III crowned him in Rome on Christmas Day.",
+          "warmup": false,
+          "fame": 2
+        },
+        {
+          "ent": "tutmask",
+          "family": "tutmask",
+          "name": "Tutankhamun's gold mask",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the making of Tutankhamun's gold mask",
+          "label": "Tutankhamun's mask made",
+          "value": -1323,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.britannica.com/topic/Tutankhamun",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "length",
+      "anchor": {
+        "ent": "tutmask",
+        "family": "tutmask",
+        "name": "Tutankhamun's gold mask",
+        "hint": "",
+        "clue": "",
+        "cat": "length",
+        "phrase": "the height of Tutankhamun's gold mask",
+        "label": "Tutankhamun's mask height",
+        "value": 0.54,
+        "approx": true,
+        "status": "verified",
+        "source": "https://www.britannica.com/topic/Tutankhamun",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "starrynight",
+          "family": "starrynight",
+          "name": "The Starry Night",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the height of The Starry Night",
+          "label": "Starry Night height",
+          "value": 0.737,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.moma.org/collection/works/79802",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "blackrhino",
+          "family": "blackrhino",
+          "name": "A black rhinoceros",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the height of a black rhinoceros at the shoulder",
+          "label": "Black rhino height",
+          "value": 1.6,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.savetherhino.org/rhino-info/rhino-species/black-rhinos/",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "seaotter",
+          "family": "seaotter",
+          "name": "An adult male northern sea otter",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the body length of a male northern sea otter",
+          "label": "Sea otter length",
+          "value": 1.3,
+          "approx": true,
+          "status": "unchecked",
+          "source": "typical figure",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "weight",
+      "anchor": {
+        "ent": "seaotter",
+        "family": "seaotter",
+        "name": "An adult male northern sea otter",
+        "hint": "",
+        "clue": "",
+        "cat": "weight",
+        "phrase": "the weight of an adult male northern sea otter",
+        "label": "A northern sea otter",
+        "value": 40,
+        "approx": true,
+        "status": "verified",
+        "source": "https://www.adfg.alaska.gov/index.cfm?adfg=viewing.marinemammals&species=seaotter",
+        "note": "Southern sea otters are smaller: males average about 29 kg.",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "curlingstone",
+          "family": "curlingstone",
+          "name": "A curling stone",
+          "hint": "the granite stone slid down the ice in curling",
+          "clue": "a stone used in a winter sport",
+          "cat": "weight",
+          "phrase": "the heaviest weight a curling stone is allowed to have",
+          "label": "Curling stone (heaviest allowed)",
+          "value": 19.96,
+          "approx": false,
+          "status": "verified",
+          "source": "https://worldcurling.org/wp-content/uploads/2023/07/2023-The-Rules-of-Curling.pdf",
+          "note": "",
+          "warmup": false,
+          "fame": 2
+        }
+      ]
+    }
+  ],
+  "warmUp": false,
+  "deepCut": false,
+  "deepCutAt": -1,
+  "num": 88
+}

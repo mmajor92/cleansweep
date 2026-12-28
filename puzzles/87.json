@@ -1,0 +1,222 @@
+{
+  "seed": 688966,
+  "slack": 1,
+  "bridges": [
+    "zebra",
+    "ostrich",
+    "wright"
+  ],
+  "legs": [
+    {
+      "cat": "speed",
+      "anchor": {
+        "ent": "redfox",
+        "family": "redfox",
+        "name": "An adult male red fox",
+        "hint": "",
+        "clue": "",
+        "cat": "speed",
+        "phrase": "the top speed of a red fox",
+        "label": "Fox top speed",
+        "value": 50,
+        "approx": true,
+        "status": "verified",
+        "source": "https://animaldiversity.org/accounts/Vulpes_vulpes/",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "komodo",
+          "family": "komodo",
+          "name": "A Komodo dragon",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the top speed of a Komodo dragon",
+          "label": "Komodo dragon top speed",
+          "value": 20,
+          "approx": true,
+          "status": "verified",
+          "source": "https://globalconservation.org/endangered-species/komodo-dragon",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "elephant",
+          "family": "elephant",
+          "name": "An elephant",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the top speed of an African elephant",
+          "label": "Elephant top speed",
+          "value": 40,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.britannica.com/animal/African-elephant",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "zebra",
+          "family": "zebra",
+          "name": "A plains zebra",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the top speed of a plains zebra",
+          "label": "Zebra top speed",
+          "value": 65,
+          "approx": true,
+          "status": "verified",
+          "source": "https://animalstribune.com/mammals/plains-zebra/",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "length",
+      "anchor": {
+        "ent": "zebra",
+        "family": "zebra",
+        "name": "A plains zebra",
+        "hint": "",
+        "clue": "",
+        "cat": "length",
+        "phrase": "the height of a plains zebra at the shoulder",
+        "label": "Zebra height",
+        "value": 1.3,
+        "approx": true,
+        "status": "verified",
+        "source": "https://en.wikipedia.org/wiki/Zebra",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "cricketbat",
+          "family": "cricketbat",
+          "name": "A cricket bat",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the length of a cricket bat",
+          "label": "Cricket bat length",
+          "value": 0.96,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.lords.org/mcc/the-laws-of-cricket/the-bat",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "ostrich",
+          "family": "ostrich",
+          "name": "An ostrich",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the height of an ostrich",
+          "label": "Ostrich height",
+          "value": 2.5,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.britannica.com/animal/ostrich",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "weight",
+      "anchor": {
+        "ent": "ostrich",
+        "family": "ostrich",
+        "name": "An ostrich",
+        "hint": "",
+        "clue": "",
+        "cat": "weight",
+        "phrase": "the weight of an adult ostrich",
+        "label": "An ostrich",
+        "value": 115,
+        "approx": true,
+        "status": "verified",
+        "source": "https://nationalzoo.si.edu/animals/ostrich",
+        "note": "The biggest males exceed 150 kg.",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "wright",
+          "family": "wright",
+          "name": "The Wright Flyer",
+          "hint": "",
+          "clue": "",
+          "cat": "weight",
+          "phrase": "the empty weight of the Wright Flyer",
+          "label": "Wright Flyer, empty",
+          "value": 274,
+          "approx": false,
+          "status": "verified",
+          "source": "https://en.wikipedia.org/wiki/Wright_Flyer",
+          "note": "That is 605 pounds.",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "date",
+      "anchor": {
+        "ent": "wright",
+        "family": "wright",
+        "name": "The Wright Flyer",
+        "hint": "",
+        "clue": "",
+        "cat": "date",
+        "phrase": "the first flight of the Wright Flyer",
+        "label": "Wright Flyer first flight",
+        "value": 1903,
+        "approx": false,
+        "status": "verified",
+        "source": "https://en.wikipedia.org/wiki/Wright_Flyer",
+        "note": "The first flight lasted 12 seconds.",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "mallard",
+          "family": "mallard",
+          "name": "The steam locomotive Mallard",
+          "hint": "the world's fastest steam locomotive",
+          "clue": "a streamlined British steam locomotive",
+          "cat": "date",
+          "phrase": "Mallard's world steam speed record",
+          "label": "Mallard breaks the record",
+          "value": 1938,
+          "approx": false,
+          "status": "verified",
+          "source": "https://en.wikipedia.org/wiki/LNER_Class_A4_4468_Mallard",
+          "note": "It happened on 3 July 1938.",
+          "warmup": false,
+          "fame": 1
+        }
+      ]
+    }
+  ],
+  "warmUp": false,
+  "deepCut": true,
+  "deepCutAt": 6,
+  "num": 87
+}

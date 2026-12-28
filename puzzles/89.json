@@ -1,0 +1,215 @@
+{
+  "seed": 704804,
+  "slack": 1,
+  "bridges": [
+    "banana",
+    "walkman"
+  ],
+  "legs": [
+    {
+      "cat": "length",
+      "anchor": {
+        "ent": "shotput",
+        "family": "shotput",
+        "name": "A men's shot put",
+        "hint": "",
+        "clue": "",
+        "cat": "length",
+        "phrase": "the diameter of a men's shot put",
+        "label": "Shot put diameter",
+        "value": 0.12,
+        "approx": true,
+        "status": "verified",
+        "source": "https://www.britannica.com/sports/athletics/The-shot-put",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "banana",
+          "family": "banana",
+          "name": "A banana",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the length of a banana",
+          "label": "Banana length",
+          "value": 0.18,
+          "approx": true,
+          "status": "unchecked",
+          "source": "USDA FoodData Central",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "weight",
+      "anchor": {
+        "ent": "banana",
+        "family": "banana",
+        "name": "A banana",
+        "hint": "",
+        "clue": "",
+        "cat": "weight",
+        "phrase": "the weight of a banana",
+        "label": "Banana weight",
+        "value": 0.12,
+        "approx": true,
+        "status": "unchecked",
+        "source": "USDA FoodData Central",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "heart",
+          "family": "heart",
+          "name": "A human heart",
+          "hint": "",
+          "clue": "",
+          "cat": "weight",
+          "phrase": "the weight of an adult human heart",
+          "label": "A human heart",
+          "value": 0.3,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.sciencefocus.com/the-human-body/top-10-what-are-the-heaviest-organs-in-the-human-body/",
+          "note": "It is about the size of your fist.",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "butter",
+          "family": "butter",
+          "name": "A block of butter",
+          "hint": "",
+          "clue": "",
+          "cat": "weight",
+          "phrase": "the weight of a standard UK block of butter",
+          "label": "A block of butter",
+          "value": 0.25,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.legislation.gov.uk/uksi/1988/2040/schedules/made/data.xht?wrap=true",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "walkman",
+          "family": "walkman",
+          "name": "The Sony Walkman",
+          "hint": "",
+          "clue": "",
+          "cat": "weight",
+          "phrase": "the weight of the first Sony Walkman",
+          "label": "Walkman weight",
+          "value": 0.39,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.sony.com/en/SonyInfo/CorporateInfo/History/sonyhistory-c.html",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "date",
+      "anchor": {
+        "ent": "walkman",
+        "family": "walkman",
+        "name": "The Sony Walkman",
+        "hint": "",
+        "clue": "",
+        "cat": "date",
+        "phrase": "the launch of the Sony Walkman",
+        "label": "Walkman launched",
+        "value": 1979,
+        "approx": false,
+        "status": "verified",
+        "source": "https://www.sony.com/en/SonyInfo/CorporateInfo/History/sonyhistory-c.html",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "shard",
+          "family": "shard",
+          "name": "The Shard",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the inauguration of the Shard",
+          "label": "Shard inaugurated",
+          "value": 2012,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.the-shard.com/news-events/news-events/2017/the-shard-five-years-on/",
+          "note": "Its viewing gallery opened in February 2013.",
+          "warmup": false,
+          "fame": 3,
+          "closer": {
+            "rival": {
+              "ent": "christredeemer",
+              "family": "christredeemer",
+              "name": "Christ the Redeemer",
+              "label": "Christ the Redeemer inaugurated",
+              "phrase": "the inauguration of Christ the Redeemer",
+              "value": 1931,
+              "fame": 3,
+              "status": "verified",
+              "source": "https://www.britannica.com/topic/Christ-the-Redeemer"
+            },
+            "itemOn": "up",
+            "dItem": 33,
+            "dRival": 48
+          }
+        },
+        {
+          "ent": "akashi",
+          "family": "akashi",
+          "name": "The Akashi Kaikyo Bridge",
+          "hint": "a Japanese suspension bridge",
+          "clue": "a Japanese suspension bridge",
+          "cat": "date",
+          "phrase": "the opening of the Akashi Kaikyo Bridge",
+          "label": "Akashi Kaikyo Bridge opens",
+          "value": 1998,
+          "approx": false,
+          "status": "verified",
+          "source": "https://britannica.com/technology/bridge-engineering/U-S-designs",
+          "note": "",
+          "warmup": false,
+          "fame": 1
+        },
+        {
+          "ent": "iphone1",
+          "family": "iphone1",
+          "name": "The original iPhone",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the launch of the original iPhone",
+          "label": "iPhone launched",
+          "value": 2007,
+          "approx": false,
+          "status": "verified",
+          "source": "https://everymac.com/systems/apple/iphone/specs/apple-iphone-specs.html",
+          "note": "It was announced in January 2007 and went on sale in June.",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    }
+  ],
+  "warmUp": false,
+  "deepCut": true,
+  "deepCutAt": 5,
+  "num": 89
+}

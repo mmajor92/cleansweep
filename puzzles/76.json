@@ -1,0 +1,199 @@
+{
+  "seed": 601857,
+  "slack": 1,
+  "bridges": [
+    "chimp",
+    "wright"
+  ],
+  "legs": [
+    {
+      "cat": "length",
+      "anchor": {
+        "ent": "bowlingpin",
+        "family": "bowlingpin",
+        "name": "A ten-pin bowling pin",
+        "hint": "",
+        "clue": "",
+        "cat": "length",
+        "phrase": "the height of a ten-pin bowling pin",
+        "label": "Bowling pin height",
+        "value": 0.381,
+        "approx": false,
+        "status": "unchecked",
+        "source": "USBC rules",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "wolf",
+          "family": "wolf",
+          "name": "A gray wolf",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the height of a gray wolf at the shoulder",
+          "label": "Wolf height",
+          "value": 0.8,
+          "approx": true,
+          "status": "unchecked",
+          "source": "typical figure",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "tutmask",
+          "family": "tutmask",
+          "name": "Tutankhamun's gold mask",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the height of Tutankhamun's gold mask",
+          "label": "Tutankhamun's mask height",
+          "value": 0.54,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.britannica.com/topic/Tutankhamun",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "chimp",
+          "family": "chimp",
+          "name": "An adult chimpanzee",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the standing height of an adult chimpanzee",
+          "label": "Chimp height",
+          "value": 1.3,
+          "approx": true,
+          "status": "verified",
+          "source": "https://kids.britannica.com/students/article/chimpanzee/310674",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "speed",
+      "anchor": {
+        "ent": "chimp",
+        "family": "chimp",
+        "name": "An adult chimpanzee",
+        "hint": "",
+        "clue": "",
+        "cat": "speed",
+        "phrase": "the top speed of a chimpanzee",
+        "label": "Chimp top speed",
+        "value": 40,
+        "approx": true,
+        "status": "verified",
+        "source": "https://homework.study.com/explanation/how-fast-are-chimpanzees.html",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "tiger",
+          "family": "tiger",
+          "name": "A tiger",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the top speed of a tiger",
+          "label": "Tiger top speed",
+          "value": 65,
+          "approx": true,
+          "status": "verified",
+          "source": "https://zooologist.com/how-fast-is-a-tiger/",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "seawise",
+          "family": "seawise",
+          "name": "The Seawise Giant",
+          "hint": "the longest ship ever built",
+          "clue": "an oil tanker",
+          "cat": "speed",
+          "phrase": "the top speed of the supertanker Seawise Giant",
+          "label": "Seawise Giant speed",
+          "value": 30.6,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.guinnessworldrecords.com/world-records/largest-oil-tanker-ever",
+          "note": "That is 16.5 knots.",
+          "warmup": false,
+          "fame": 1
+        },
+        {
+          "ent": "wright",
+          "family": "wright",
+          "name": "The Wright Flyer",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the top speed of the Wright Flyer",
+          "label": "Wright Flyer top speed",
+          "value": 48,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.nps.gov/articles/wrightflyer.htm",
+          "note": "That is an estimate of 30 mph.",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "weight",
+      "anchor": {
+        "ent": "wright",
+        "family": "wright",
+        "name": "The Wright Flyer",
+        "hint": "",
+        "clue": "",
+        "cat": "weight",
+        "phrase": "the empty weight of the Wright Flyer",
+        "label": "Wright Flyer, empty",
+        "value": 274,
+        "approx": false,
+        "status": "verified",
+        "source": "https://en.wikipedia.org/wiki/Wright_Flyer",
+        "note": "That is 605 pounds.",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "rosetta",
+          "family": "rosetta",
+          "name": "The Rosetta Stone",
+          "hint": "",
+          "clue": "",
+          "cat": "weight",
+          "phrase": "the weight of the Rosetta Stone",
+          "label": "Rosetta Stone weight",
+          "value": 760,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.britishmuseum.org/collection/object/Y_EA24",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    }
+  ],
+  "warmUp": false,
+  "deepCut": true,
+  "deepCutAt": 4,
+  "num": 76
+}

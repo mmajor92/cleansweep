@@ -1,0 +1,199 @@
+{
+  "seed": 657290,
+  "slack": 1,
+  "bridges": [
+    "moose",
+    "komodo"
+  ],
+  "legs": [
+    {
+      "cat": "speed",
+      "anchor": {
+        "ent": "bluewhale",
+        "family": "bluewhale",
+        "name": "A blue whale",
+        "hint": "",
+        "clue": "",
+        "cat": "speed",
+        "phrase": "the top burst speed of a blue whale",
+        "label": "Blue whale top speed",
+        "value": 50,
+        "approx": true,
+        "status": "verified",
+        "source": "https://www.britannica.com/animal/blue-whale",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "walrus",
+          "family": "walrus",
+          "name": "A walrus",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the top speed of a walrus",
+          "label": "Walrus top speed",
+          "value": 35,
+          "approx": true,
+          "status": "verified",
+          "source": "https://resources.arctickingdom.com/10-fun-facts-about-walrus",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "modelt",
+          "family": "modelt",
+          "name": "A 1909 Ford Model T",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the top speed of a Ford Model T",
+          "label": "Model T top speed",
+          "value": 68,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.quora.com/How-did-people-react-to-the-experience-of-driving-a-Ford-Model-T-at-speeds-over-40-mph-compared-to-the-slower-pace-of-horse-drawn-transportation",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "moose",
+          "family": "moose",
+          "name": "A moose",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the top speed of a moose",
+          "label": "Moose top speed",
+          "value": 56,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.britannica.com/summary/moose-mammal",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "length",
+      "anchor": {
+        "ent": "moose",
+        "family": "moose",
+        "name": "A moose",
+        "hint": "",
+        "clue": "",
+        "cat": "length",
+        "phrase": "the height of a moose",
+        "label": "Moose height",
+        "value": 1.9,
+        "approx": true,
+        "status": "verified",
+        "source": "https://www.britannica.com/summary/moose-mammal",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "dairycow",
+          "family": "dairycow",
+          "name": "A dairy cow",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the height of a dairy cow",
+          "label": "Dairy cow height",
+          "value": 1.45,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.holsteinusa.com/holstein_breed/breedhistory.html",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "komodo",
+          "family": "komodo",
+          "name": "A Komodo dragon",
+          "hint": "",
+          "clue": "",
+          "cat": "length",
+          "phrase": "the length of a Komodo dragon",
+          "label": "Komodo dragon length",
+          "value": 2.6,
+          "approx": true,
+          "status": "verified",
+          "source": "https://globalconservation.org/endangered-species/komodo-dragon",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "speed",
+      "anchor": {
+        "ent": "komodo",
+        "family": "komodo",
+        "name": "A Komodo dragon",
+        "hint": "",
+        "clue": "",
+        "cat": "speed",
+        "phrase": "the top speed of a Komodo dragon",
+        "label": "Komodo dragon top speed",
+        "value": 20,
+        "approx": true,
+        "status": "verified",
+        "source": "https://globalconservation.org/endangered-species/komodo-dragon",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "challenger2",
+          "family": "challenger2",
+          "name": "The Challenger 2 tank",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the top speed of the Challenger 2 tank",
+          "label": "Challenger 2 top speed",
+          "value": 59,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.army.mod.uk/equipment/combat-vehicles/",
+          "note": "",
+          "warmup": false,
+          "fame": 2
+        },
+        {
+          "ent": "exxonvaldez",
+          "family": "exxonvaldez",
+          "name": "The Exxon Valdez",
+          "hint": "the tanker behind the 1989 Alaska oil spill",
+          "clue": "an American oil tanker",
+          "cat": "speed",
+          "phrase": "the top speed of the Exxon Valdez",
+          "label": "Exxon Valdez top speed",
+          "value": 30.1,
+          "approx": false,
+          "status": "verified",
+          "source": "https://en.wikipedia.org/wiki/Exxon_Valdez",
+          "note": "That is 16.25 knots.",
+          "warmup": false,
+          "fame": 1
+        }
+      ]
+    }
+  ],
+  "warmUp": false,
+  "deepCut": true,
+  "deepCutAt": 6,
+  "num": 83
+}

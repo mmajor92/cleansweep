@@ -1,0 +1,199 @@
+{
+  "seed": 728561,
+  "slack": 1,
+  "bridges": [
+    "hindenburg",
+    "bigben"
+  ],
+  "legs": [
+    {
+      "cat": "speed",
+      "anchor": {
+        "ent": "cheetah",
+        "family": "cheetah",
+        "name": "A cheetah",
+        "hint": "",
+        "clue": "",
+        "cat": "speed",
+        "phrase": "the top speed of a cheetah",
+        "label": "Cheetah top speed",
+        "value": 110,
+        "approx": true,
+        "status": "verified",
+        "source": "https://en.wikipedia.org/wiki/Fastest_animals",
+        "note": "Measured top speeds run from about 93 to 121 km/h.",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "lusitania",
+          "family": "lusitania",
+          "name": "The Lusitania",
+          "hint": "the Cunard liner sunk by a German U-boat in 1915",
+          "clue": "a British ocean liner",
+          "cat": "speed",
+          "phrase": "the top speed of the Lusitania",
+          "label": "Lusitania top speed",
+          "value": 49.4,
+          "approx": true,
+          "status": "verified",
+          "source": "https://en.wikipedia.org/wiki/RMS_Lusitania",
+          "note": "That was her best single day's run, 26.7 knots, in 1914.",
+          "warmup": false,
+          "fame": 2
+        },
+        {
+          "ent": "hindenburg",
+          "family": "hindenburg",
+          "name": "The Hindenburg",
+          "hint": "",
+          "clue": "",
+          "cat": "speed",
+          "phrase": "the top speed of the airship Hindenburg",
+          "label": "Hindenburg top speed",
+          "value": 135,
+          "approx": true,
+          "status": "verified",
+          "source": "https://www.wikidata.org/wiki/Q217964",
+          "note": "Sources give 122 to 135 km/h.",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "date",
+      "anchor": {
+        "ent": "hindenburg",
+        "family": "hindenburg",
+        "name": "The Hindenburg",
+        "hint": "",
+        "clue": "",
+        "cat": "date",
+        "phrase": "the first flight of the Hindenburg",
+        "label": "Hindenburg first flies",
+        "value": 1936,
+        "approx": false,
+        "status": "wikidata",
+        "source": "https://www.wikidata.org/wiki/Q217964",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "bigben",
+          "family": "bigben",
+          "name": "Big Ben's tower",
+          "hint": "",
+          "clue": "",
+          "cat": "date",
+          "phrase": "the completion of the Elizabeth Tower",
+          "label": "Elizabeth Tower completed",
+          "value": 1859,
+          "approx": false,
+          "status": "verified",
+          "source": "https://en.wikipedia.org/wiki/Big_Ben",
+          "note": "The Great Clock started on 31 May 1859.",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    },
+    {
+      "cat": "count",
+      "anchor": {
+        "ent": "bigben",
+        "family": "bigben",
+        "name": "Big Ben's tower",
+        "hint": "",
+        "clue": "",
+        "cat": "count",
+        "phrase": "the number of steps to the Elizabeth Tower's belfry",
+        "label": "Big Ben steps",
+        "value": 334,
+        "approx": false,
+        "status": "verified",
+        "source": "https://en.wikipedia.org/wiki/Big_Ben",
+        "note": "",
+        "warmup": false,
+        "fame": 3
+      },
+      "items": [
+        {
+          "ent": "un",
+          "family": "un",
+          "name": "The United Nations",
+          "hint": "",
+          "clue": "",
+          "cat": "count",
+          "phrase": "the number of member states of the United Nations",
+          "label": "UN member states",
+          "value": 193,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.iclrs.org/?p=9666",
+          "note": "",
+          "warmup": false,
+          "fame": 2
+        },
+        {
+          "ent": "tube",
+          "family": "tube",
+          "name": "The London Underground",
+          "hint": "the Tube, the world's oldest underground railway",
+          "clue": "a capital city's underground railway",
+          "cat": "count",
+          "phrase": "the number of stations on the London Underground",
+          "label": "Tube stations",
+          "value": 272,
+          "approx": false,
+          "status": "verified",
+          "source": "https://en.wikipedia.org/wiki/London_Underground",
+          "note": "It has 11 lines.",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "bones",
+          "family": "bones",
+          "name": "Human bones",
+          "hint": "",
+          "clue": "",
+          "cat": "count",
+          "phrase": "the number of bones in an adult human body",
+          "label": "Adult human bones",
+          "value": 206,
+          "approx": false,
+          "status": "verified",
+          "source": "https://www.themeasureofthings.com/CountOfThings/results.php?amt=127",
+          "note": "",
+          "warmup": false,
+          "fame": 3
+        },
+        {
+          "ent": "newborn",
+          "family": "newborn",
+          "name": "A newborn baby",
+          "hint": "",
+          "clue": "",
+          "cat": "count",
+          "phrase": "the number of bones in a newborn baby's body",
+          "label": "Bones in a newborn",
+          "value": 300,
+          "approx": true,
+          "status": "verified",
+          "source": "https://kidshealth.org/en/parents/bones-muscles-joints.html",
+          "note": "Many fuse together, leaving 206 in an adult.",
+          "warmup": false,
+          "fame": 3
+        }
+      ]
+    }
+  ],
+  "warmUp": false,
+  "deepCut": false,
+  "deepCutAt": -1,
+  "num": 92
+}
